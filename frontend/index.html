@@ -150,7 +150,32 @@
             <input type="number" id="houseAge" value="2" min="0" max="60" />
           </div>
         </div>
+         <!-- Property Type & Disaster Risk -->
+<div class="form-row two-col">
+  <div class="form-group">
+    <label for="propertyType">Property Type</label>
+    <select id="propertyType">
+      <option value="house">House + Land (Built Property)</option>
+      <option value="land">Land / Ghaderi Only</option>
+    </select>
+  </div>
+  <div class="form-group">
+    <label for="disasterRisk">River / Disaster Risk Factor</label>
+    <select id="disasterRisk">
+      <option value="none">Auto-Detect via Map Coordinates</option>
+      <option value="river">Near River / Flood Zone (-15%)</option>
+      <option value="landslide">Steep Slope / Landslide Risk (-20%)</option>
+      <option value="high_voltage">High-Tension Line / Setback (-10%)</option>
+    </select>
+  </div>
+</div>
 
+<!-- Photo Upload for AI Condition Grading -->
+<div class="form-group upload-box">
+  <label for="propertyPhoto">Upload House or Land Photo <span class="muted">(AI inspects structural condition & plot clearing)</span></label>
+  <input type="file" id="propertyPhoto" accept="image/*" />
+  <img id="photoPreview" alt="Property preview" style="display:none; max-height:140px; margin-top:8px; border-radius:8px; object-fit:cover;" />
+</div>
         <!-- Optional Deal Analyzer Input -->
         <div class="form-group deal-input-box">
           <label for="askingPrice">Seller Asking Price in NPR Lakhs <span class="muted">(Optional — unlocks Deal Analyzer)</span></label>

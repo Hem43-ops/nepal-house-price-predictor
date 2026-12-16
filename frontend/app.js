@@ -179,39 +179,42 @@ function animateNumber(elementId, targetVal, decimals = 2) {
 async function handlePredict(e) {
   e.preventDefault();
   const btn = document.getElementById("submitBtn");
-  btn.textContent = "Running LightGBM Inference...";
+  btn.textContent = "Analyzing Photo, Surroundings & Price...";
   btn.disabled = true;
 
+  const formData = new FormData();
+  formData.append("municipality", document.getElementById("municipalitySelect").value);
+  formData.append("property_type", document.getElementById("propertyType").value);
+  formData.append("area_value", document.getElementById("areaValue").value);
+  formData.append("area_unit", document.getElementById("areaUnit").value);
+  formData.append("bedrooms", document.getElementById("bedrooms").value);
+  formData.append("bathrooms", document.getElementById("bathrooms").value);
+  formData.append("floors", document.getElementById("floors").value);
+  formData.append("parking", document.getElementById("parking").value);
+  formData.append("road_width_ft", document.getElementById("roadWidth").value);
+  formData.append("is_pitched_road", document.getElementById("isPitched").value);
+  formData.append("facing", document.getElementById("facing").value);
+  formData.append("house_age_years", document.getElementById("houseAge").value);
+  formData.append("manual_disaster_risk", document.getElementById("disasterRisk").value);
+
+  if (customCoords) {
+    formData.append("custom_lat", customCoords.lat);
+    formData.append("custom_lon", customCoords.lon);
+  }
   const askingVal = document.getElementById("askingPrice").value;
-  const payload = {
-    municipality: document.getElementById("municipalitySelect").value,
-    area_value: parseFloat(document.getElementById("areaValue").value),
-    area_unit: document.getElementById("areaUnit").value,
-    bedrooms: parseInt(document.getElementById("bedrooms").value),
-    bathrooms: parseInt(document.getElementById("bathrooms").value),
-    floors: parseFloat(document.getElementById("floors").value),
-    parking: parseInt(document.getElementById("parking").value),
-    road_width_ft: parseInt(document.getElementById("roadWidth").value),
-    is_pitched_road: parseInt(document.getElementById("isPitched").value),
-    facing: document.getElementById("facing").value,
-    house_age_years: parseInt(document.getElementById("houseAge").value),
-    custom_lat: customCoords ? customCoords.lat : null,
-    custom_lon: customCoords ? customCoords.lon : null,
-    asking_price_lakhs: askingVal ? parseFloat(askingVal) : null,
-  };
+  if (askingVal) formData.append("asking_price_lakhs", askingVal);
+
+  const photoFile = document.getElementById("propertyPhoto").files[0];
+  if (photoFile) formData.append("photo", photoFile);
 
   try {
-    const res = await fetch("/api/predict", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(payload),
-    });
+    const res = await fetch("/api/predict", { method: "POST", body: formData });
     const data = await res.json();
 
     animateNumber("predLakhs", data.predicted_price_lakhs, 2);
     animateNumber("predCrores", data.predicted_price_crores, 2);
     document.getElementById("rateSqft").textContent =
-      `NPR ${Number(data.rate_per_sqft_npr).toLocaleString()} / sq.ft`;
+      `NPR ${Number(data.rate_per_sqft_npr).toLocaleString()} / sq.ft (Base: ${data.base_model_lakhs}L)`;
 
     const banner = document.getElementById("dealBanner");
     banner.className = `deal-banner ${data.deal_type}`;
@@ -220,18 +223,37 @@ async function handlePredict(e) {
     document.getElementById("hubInfo").textContent =
       `${data.nearest_hub_name} (${data.dist_to_nearest_hub_km} km)`;
     document.getElementById("spaceRatio").textContent =
-      `${data.sqft_per_bedroom} sq.ft / bed`;
+      `${data.computed_area_sqft} sq.ft total`;
     document.getElementById("commScore").textContent =
-      `${data.commercial_index} / 5.0`;
+      `${data.photo_analysis.condition_multiplier}x photo • ${data.surroundings.amenity_multiplier}x area`;
     document.getElementById("zoneInfo").textContent =
-      `${data.ecological_belt} (Tier ${data.city_tier})`;
+      `${data.ecological_belt} (${data.property_type.toUpperCase()})`;
 
-    addHistoryItem(data, payload);
+    document.getElementById("condLabel").textContent = data.photo_analysis.condition_label;
+    document.getElementById("condNotes").textContent = data.photo_analysis.visual_notes;
+    document.getElementById("amenitySummary").textContent =
+      `${data.surroundings.hospitals} Hospitals, ${data.surroundings.schools} Schools/Colleges, ${data.surroundings.markets} Markets`;
+
+    const hazardEl = document.getElementById("hazardSummary");
+    if (data.surroundings.hazard_alerts.length > 0) {
+      hazardEl.style.color = "#fb7185";
+      hazardEl.textContent = `⚠️ Risk Factor (${data.surroundings.disaster_multiplier}x): ` + data.surroundings.hazard_alerts.join(" | ");
+    } else {
+      hazardEl.style.color = "#34d399";
+      hazardEl.textContent = "✅ No immediate river/flood or cliff hazards detected within 500m.";
+    }
+
+    addHistoryItem(data, {
+      area_value: document.getElementById("areaValue").value,
+      area_unit: document.getElementById("areaUnit").value,
+      bedrooms: document.getElementById("bedrooms").value,
+    });
   } finally {
     btn.textContent = "Calculate AI Valuation";
     btn.disabled = false;
   }
 }
+
 
 function addHistoryItem(data, payload) {
   const list = document.getElementById("historyList");
@@ -251,6 +273,17 @@ function addHistoryItem(data, payload) {
 }
 
 // Event Listeners
+document.getElementById("propertyPhoto").addEventListener("change", (e) => {
+  const file = e.target.files[0];
+  const preview = document.getElementById("photoPreview");
+  if (file) {
+    preview.src = URL.createObjectURL(file);
+    preview.style.display = "block";
+  } else {
+    preview.style.display = "none";
+  }
+});
+
 document.addEventListener("DOMContentLoaded", () => {
   initMap();
   loadLocations();
