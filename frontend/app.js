@@ -11,7 +11,7 @@ let allLocations = [];
 let map, marker;
 let customCoords = null;
 
-// 1. Initialize Leaflet Map centered on Nepal
+// 1. Initialize Leaflet Map with Street & Satellite Views
 function initMap() {
   const streetLayer = L.tileLayer(
     "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
@@ -35,7 +35,6 @@ function initMap() {
     layers: [streetLayer],
   });
 
-  // Add Street / Satellite switcher in top-right of map
   L.control
     .layers(
       { "Street Map": streetLayer, "Satellite View": satelliteLayer },
@@ -46,7 +45,6 @@ function initMap() {
 
   marker = L.marker([27.7006, 83.4484], { draggable: true }).addTo(map);
 
-  // Force Leaflet to render tiles cleanly after CSS grid layout settles
   setTimeout(() => map.invalidateSize(), 250);
 
   map.on("click", (e) => {
@@ -79,7 +77,6 @@ async function loadLocations() {
       .map((d) => `<option value="${d}">${d}</option>`)
       .join("");
 
-    // Default to Rupandehi (Butwal / Bhairahawa) or Kathmandu
     distSelect.value = districts.includes("RUPANDEHI") ? "RUPANDEHI" : districts[0];
     populateMunicipalities(distSelect.value);
   } catch (err) {
@@ -112,7 +109,6 @@ function syncLocationMetadata() {
   document.getElementById("beltBadge").textContent =
     `${loc.ecological_belt} Belt • Tier ${loc.city_tier}`;
 
-  // Automatically switch suggested unit based on ecological belt
   const unitSelect = document.getElementById("areaUnit");
   if (loc.ecological_belt === "Terai" && unitSelect.value === "aana") {
     unitSelect.value = "kattha";
@@ -123,7 +119,6 @@ function syncLocationMetadata() {
   }
   updateLiveSqft();
 
-  // Fly map to selected municipality
   customCoords = null;
   map.flyTo([loc.latitude, loc.longitude], 12, { duration: 0.8 });
   marker.setLatLng([loc.latitude, loc.longitude]);
@@ -175,7 +170,7 @@ function animateNumber(elementId, targetVal, decimals = 2) {
   requestAnimationFrame(tick);
 }
 
-// 5. Submit Prediction Request & Save History
+// 5. Submit Prediction Request & Handle Validation Errors
 async function handlePredict(e) {
   e.preventDefault();
   const btn = document.getElementById("submitBtn");
@@ -207,9 +202,22 @@ async function handlePredict(e) {
   const photoFile = document.getElementById("propertyPhoto").files[0];
   if (photoFile) formData.append("photo", photoFile);
 
-  try {
+ try {
     const res = await fetch("/api/predict", { method: "POST", body: formData });
-    const data = await res.json();
+    const rawText = await res.text();
+    let data = {};
+    try {
+      data = JSON.parse(rawText);
+    } catch {
+      data = { detail: rawText || `Server error (HTTP ${res.status})` };
+    }
+
+    if (!res.ok) {
+      const banner = document.getElementById("dealBanner");
+      banner.className = "deal-banner overpriced";
+      banner.textContent = `⚠️ ${data.detail || `Error ${res.status}`}`;
+      return;
+    }
 
     animateNumber("predLakhs", data.predicted_price_lakhs, 2);
     animateNumber("predCrores", data.predicted_price_crores, 2);
@@ -248,12 +256,15 @@ async function handlePredict(e) {
       area_unit: document.getElementById("areaUnit").value,
       bedrooms: document.getElementById("bedrooms").value,
     });
+  } catch (err) {
+    const banner = document.getElementById("dealBanner");
+    banner.className = "deal-banner overpriced";
+    banner.textContent = "⚠️ Network error connecting to valuation server.";
   } finally {
     btn.textContent = "Calculate AI Valuation";
     btn.disabled = false;
   }
 }
-
 
 function addHistoryItem(data, payload) {
   const list = document.getElementById("historyList");
@@ -272,23 +283,23 @@ function addHistoryItem(data, payload) {
   list.prepend(li);
 }
 
-// Event Listeners
-document.getElementById("propertyPhoto").addEventListener("change", (e) => {
-  const file = e.target.files[0];
-  const preview = document.getElementById("photoPreview");
-  if (file) {
-    preview.src = URL.createObjectURL(file);
-    preview.style.display = "block";
-  } else {
-    preview.style.display = "none";
-  }
-});
-
+// 6. Initialize All Listeners After DOM Loads
 document.addEventListener("DOMContentLoaded", () => {
   initMap();
   loadLocations();
   bindSliders();
   updateLiveSqft();
+
+  document.getElementById("propertyPhoto").addEventListener("change", (e) => {
+    const file = e.target.files[0];
+    const preview = document.getElementById("photoPreview");
+    if (file) {
+      preview.src = URL.createObjectURL(file);
+      preview.style.display = "block";
+    } else {
+      preview.style.display = "none";
+    }
+  });
 
   document.getElementById("districtSelect").addEventListener("change", (e) => {
     populateMunicipalities(e.target.value);

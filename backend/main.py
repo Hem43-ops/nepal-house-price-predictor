@@ -231,10 +231,11 @@ async def predict_price(
         alerts.append("User-flagged: High-tension line / ROW restriction (-10%)")
 
     # Multiply multipliers instead of subtracting
+    amenity_mult = surroundings.get("amenity_multiplier", 1.0)
     final_lakhs = round(
         base_pred_lakhs
-        * photo_analysis["condition_multiplier"]
-        * surroundings["amenity_multiplier"]
+        * photo_analysis.get("condition_multiplier", 1.0)
+        * amenity_mult
         * disaster_mult,
         2,
     )
