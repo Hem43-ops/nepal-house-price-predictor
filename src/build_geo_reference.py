@@ -48,37 +48,80 @@ def get_city_tier(muni_name):
         return 3
     return 4
 
+def get_all_rings(geom):
+    coords = geom.get("coordinates", [])
+    if geom.get("type") == "MultiPolygon":
+        return [poly[0] for poly in coords if poly]
+    elif geom.get("type") == "Polygon":
+        return [coords[0]] if coords else []
+    return []
+
 def extract_centroid(geom, fallback_lat=27.7172, fallback_lon=85.3240):
-    try:
-        coords = geom.get("coordinates", [])
-        flat = coords[0][0] if geom.get("type") == "MultiPolygon" else coords[0]
-        lon = sum(c[0] for c in flat) / len(flat)
-        lat = sum(c[1] for c in flat) / len(flat)
-        return round(lat, 5), round(lon, 5)
-    except Exception:
+    rings = get_all_rings(geom)
+    if not rings:
         return fallback_lat, fallback_lon
+    pts = [pt for ring in rings for pt in ring]
+    lon = sum(c[0] for c in pts) / len(pts)
+    lat = sum(c[1] for c in pts) / len(pts)
+    return round(lat, 5), round(lon, 5)
+
+def point_in_ring(lon, lat, ring):
+    inside = False
+    n = len(ring)
+    j = n - 1
+    for i in range(n):
+        xi, yi = ring[i][0], ring[i][1]
+        xj, yj = ring[j][0], ring[j][1]
+        if ((yi > lat) != (yj > lat)) and (lon < (xj - xi) * (lat - yi) / (yj - yi + 1e-12) + xi):
+            inside = not inside
+        j = i
+    return inside
+
+def find_district_for_point(lat, lon, district_polygons):
+    for dist_name, rings in district_polygons:
+        for ring in rings:
+            if point_in_ring(lon, lat, ring):
+                return dist_name
+    # Fallback: nearest district centroid
+    best_dist = "UNKNOWN"
+    best_d2 = float("inf")
+    for dist_name, rings in district_polygons:
+        pts = [pt for r in rings for pt in r]
+        c_lon = sum(p[0] for p in pts) / len(pts)
+        c_lat = sum(p[1] for p in pts) / len(pts)
+        d2 = (lat - c_lat) ** 2 + (lon - c_lon) ** 2
+        if d2 < best_d2:
+            best_d2 = d2
+            best_dist = dist_name
+    return best_dist
 
 def build_master_locations():
-    # Read raw GeoJSON directly (bypasses the missing meta_en.json bug in get_municipality)
-    muni_fc = nepal_geo_data.get_municipalities_geojson()
-    features = muni_fc.get("features", [])
-    print(f"Loaded {len(features)} municipality polygons directly from GeoJSON.")
-
-    records = []
-    for feat in features:
+    # 1. Load all 77 district polygons
+    dist_fc = nepal_geo_data.get_geojson()
+    district_polygons = []
+    for feat in dist_fc.get("features", []):
         props = feat.get("properties", {})
-        # Inspect available keys safely
-        district = str(
-            props.get("DISTRICT") or props.get("district_name_en") or props.get("District") or ""
+        d_name = str(
+            props.get("DISTRICT") or props.get("district") or props.get("district_name_en") or ""
         ).upper().strip()
+        rings = get_all_rings(feat.get("geometry", {}))
+        if d_name and rings:
+            district_polygons.append((d_name, rings))
+
+    # 2. Match each of the 753 municipalities to its true district via point-in-polygon
+    muni_fc = nepal_geo_data.get_municipalities_geojson()
+    records = []
+    for feat in muni_fc.get("features", []):
+        props = feat.get("properties", {})
         muni_name = str(
-            props.get("gapa_napa") or props.get("PALIKA") or props.get("municipality_name_en") or props.get("GaPa_NaPa") or ""
+            props.get("gapa_napa") or props.get("PALIKA") or props.get("municipality_name_en") or ""
         ).strip()
         province = str(
-            props.get("PROVINCE") or props.get("province_name_en") or props.get("Province") or ""
+            props.get("PROVINCE") or props.get("province") or props.get("province_name_en") or ""
         ).strip()
 
         lat, lon = extract_centroid(feat.get("geometry", {}))
+        district = find_district_for_point(lat, lon, district_polygons)
 
         records.append({
             "province": province,
@@ -96,8 +139,7 @@ def build_master_locations():
     df.to_csv(out_path, index=False, encoding="utf-8")
 
     print(f"SUCCESS: Wrote {len(df)} rows across {df['district'].nunique()} districts.")
-    print(f"File size: {os.path.getsize(out_path)} bytes at {out_path}\n")
-    print(df.head(10).to_string(index=False))
+    print(df[df["municipality"].str.contains("Butwal|Kathmandu|Inaruwa|Ilam|Thuli Bheri|Kawasoti", case=False, na=False)][["district", "municipality", "ecological_belt", "city_tier"]].to_string(index=False))
 
 if __name__ == "__main__":
     build_master_locations()
