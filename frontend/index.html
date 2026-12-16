@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GharMulya AI • Nepal Property Valuation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow"></div>
+
+  <header class="navbar">
+    <div class="container nav-content">
+      <div class="brand">
+        <span class="brand-badge">🇳🇵 77 DISTRICTS</span>
+        <h1>GharMulya <span class="accent">AI</span></h1>
+      </div>
+      <div class="nav-pills">
+        <button type="button" class="quick-city-btn" data-dist="KATHMANDU" data-muni="Kathmandu Metropolitian City">Kathmandu</button>
+        <button type="button" class="quick-city-btn" data-dist="RUPANDEHI" data-muni="Butwal Sub-Metropolitian City">Butwal</button>
+        <button type="button" class="quick-city-btn" data-dist="RUPANDEHI" data-muni="Siddharthanagar Municipality">Bhairahawa</button>
+        <button type="button" class="quick-city-btn" data-dist="KASKI" data-muni="Pokhara Metropolitian City">Pokhara</button>
+        <button type="button" class="quick-city-btn" data-dist="MORANG" data-muni="Biratnagar Metropolitian City">Biratnagar</button>
+        <button type="button" class="quick-city-btn" data-dist="SUNSARI" data-muni="Inaruwa Municipality">Inaruwa</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-grid">
+    <!-- Left Column: Interactive Form + Map -->
+    <section class="card form-card">
+      <div class="card-header">
+        <h2>Property Parameters</h2>
+        <span id="beltBadge" class="tag">Select Location</span>
+      </div>
+
+      <form id="predictForm">
+        <!-- Location Cascade -->
+        <div class="form-row two-col">
+          <div class="form-group">
+            <label for="districtSelect">District</label>
+            <select id="districtSelect" required>
+              <option value="">Loading 77 districts...</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="municipalitySelect">City / Municipality</label>
+            <select id="municipalitySelect" required>
+              <option value="">Select district first</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Interactive Map Pin Dropper -->
+        <div class="map-wrapper">
+          <div class="map-toolbar">
+            <span>📍 Click map to fine-tune exact neighborhood pin</span>
+            <span id="coordDisplay" class="coord-text">27.7172° N, 85.3240° E</span>
+          </div>
+          <div id="nepalMap"></div>
+        </div>
+
+        <!-- Land Area & Live Converter -->
+        <div class="form-row area-row">
+          <div class="form-group">
+            <label for="areaValue">Land / Build Area</label>
+            <input type="number" step="0.01" id="areaValue" value="5" min="0.1" required />
+          </div>
+          <div class="form-group">
+            <label for="areaUnit">Local Unit</label>
+            <select id="areaUnit">
+              <option value="aana">Aana (Hill / KTM)</option>
+              <option value="ropani">Ropani</option>
+              <option value="kattha">Kattha (Terai)</option>
+              <option value="dhur">Dhur</option>
+              <option value="bigha">Bigha</option>
+              <option value="sqft">Sq. Feet</option>
+            </select>
+          </div>
+          <div class="live-conversion">
+            <span class="conv-label">Normalized</span>
+            <strong id="liveSqftDisplay">1,711.25 sq. ft.</strong>
+          </div>
+        </div>
+
+        <!-- Interactive Range Sliders for Structure -->
+        <div class="sliders-grid">
+          <div class="slider-box">
+            <div class="slider-top">
+              <label for="bedrooms">Bedrooms</label>
+              <span id="bedroomsVal" class="val-pill">4</span>
+            </div>
+            <input type="range" id="bedrooms" min="1" max="12" value="4" />
+          </div>
+
+          <div class="slider-box">
+            <div class="slider-top">
+              <label for="bathrooms">Bathrooms</label>
+              <span id="bathroomsVal" class="val-pill">3</span>
+            </div>
+            <input type="range" id="bathrooms" min="1" max="10" value="3" />
+          </div>
+
+          <div class="slider-box">
+            <div class="slider-top">
+              <label for="floors">Floors</label>
+              <span id="floorsVal" class="val-pill">2.5</span>
+            </div>
+            <input type="range" id="floors" min="1" max="6" step="0.5" value="2.5" />
+          </div>
+
+          <div class="slider-box">
+            <div class="slider-top">
+              <label for="roadWidth">Road Width (ft)</label>
+              <span id="roadWidthVal" class="val-pill">16 ft</span>
+            </div>
+            <input type="range" id="roadWidth" min="6" max="40" step="1" value="16" />
+          </div>
+        </div>
+
+        <!-- Novel Domain Features -->
+        <div class="form-row four-col">
+          <div class="form-group">
+            <label for="isPitched">Road Surface</label>
+            <select id="isPitched">
+              <option value="1">Blacktopped (Pitched)</option>
+              <option value="0">Gravel / Earthen</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="facing">Vastu Facing</label>
+            <select id="facing">
+              <option value="East">East (1.00x)</option>
+              <option value="South-East">South-East (0.95x)</option>
+              <option value="South">South (0.85x)</option>
+              <option value="North-East">North-East (0.80x)</option>
+              <option value="West">West (0.70x)</option>
+              <option value="North">North (0.65x)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="parking">Car Parking</label>
+            <input type="number" id="parking" value="1" min="0" max="8" />
+          </div>
+          <div class="form-group">
+            <label for="houseAge">Age (Years)</label>
+            <input type="number" id="houseAge" value="2" min="0" max="60" />
+          </div>
+        </div>
+
+        <!-- Optional Deal Analyzer Input -->
+        <div class="form-group deal-input-box">
+          <label for="askingPrice">Seller Asking Price in NPR Lakhs <span class="muted">(Optional — unlocks Deal Analyzer)</span></label>
+          <input type="number" step="0.5" id="askingPrice" placeholder="e.g., 310" />
+        </div>
+
+        <button type="submit" id="submitBtn" class="btn-primary">
+          Calculate AI Valuation
+        </button>
+      </form>
+    </section>
+
+    <!-- Right Column: Live Valuation Dashboard & History -->
+    <aside class="results-column">
+      <div class="card result-card">
+        <div class="card-header">
+          <h2>AI Market Valuation</h2>
+          <span class="model-tag">LightGBM • R² 0.95</span>
+        </div>
+
+        <div id="priceHero" class="price-hero">
+          <span class="hero-subtitle">Estimated Fair Value</span>
+          <div class="hero-amount">NPR <span id="predLakhs">0.00</span> <small>Lakhs</small></div>
+          <div class="hero-crore">≈ NPR <span id="predCrores">0.00</span> Crore • <span id="rateSqft">NPR 0 / sq.ft</span></div>
+        </div>
+
+        <div id="dealBanner" class="deal-banner neutral">
+          Enter property details and click Calculate
+        </div>
+
+        <!-- Engineered Feature Telemetry -->
+        <div class="metrics-grid">
+          <div class="metric-tile">
+            <span class="m-label">Nearest Trade/Airport Hub</span>
+            <strong id="hubInfo">—</strong>
+          </div>
+          <div class="metric-tile">
+            <span class="m-label">Space Efficiency</span>
+            <strong id="spaceRatio">—</strong>
+          </div>
+          <div class="metric-tile">
+            <span class="m-label">Commercial Score</span>
+            <strong id="commScore">—</strong>
+          </div>
+          <div class="metric-tile">
+            <span class="m-label">Ecological Zone</span>
+            <strong id="zoneInfo">—</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- Recent Comparisons History -->
+      <div class="card history-card">
+        <div class="card-header">
+          <h3>Recent Valuations</h3>
+          <button type="button" id="clearHistoryBtn" class="text-btn">Clear</button>
+        </div>
+        <ul id="historyList" class="history-list">
+          <li class="empty-history">Your evaluated properties will appear here for side-by-side comparison.</li>
+        </ul>
+      </div>
+    </aside>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
