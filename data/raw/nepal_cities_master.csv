@@ -1,0 +1,778 @@
+province,district,municipality,ecological_belt,city_tier,latitude,longitude
+Province No. 1,,Aatharai Tribeni Gaunpalika,Hill,3,27.31259,87.62215
+Province No. 1,,Maiwakhola Gaunpalika,Hill,4,27.38168,87.51932
+Province No. 1,,Meringden Gaunpalika,Hill,4,27.47199,87.5469
+Province No. 1,,Mikwakhola Gaunpalika,Hill,4,27.56829,87.62822
+Province No. 1,,Phaktanlung Gaunpalika,Hill,4,27.70303,87.8858
+Province No. 1,,Phungling Municipality,Hill,4,27.3821,87.72265
+Province No. 1,,Sidingba Gaunpalika,Hill,4,27.35168,87.94239
+Province No. 1,,Sirijanga Gaunpalika,Hill,4,27.48043,87.96044
+Province No. 1,,Pathivara Yangwarak Gaunpalika,Hill,4,27.31887,87.75871
+Province No. 1,,Falelung Gaunpalika,Hill,4,27.17125,87.93198
+Province No. 1,,Falgunanda Gaunpalika,Hill,4,27.04966,87.73992
+Province No. 1,,Hilihan Gaunpalika,Hill,4,27.2198,87.76432
+Province No. 1,,Kummayak Gaunpalika,Hill,4,27.06463,87.63784
+Province No. 1,,Miklajung Gaunpalika,Hill,4,26.94008,87.62322
+Province No. 1,,Phidim Municipality,Hill,4,27.1177,87.79435
+Province No. 1,,Tumbewa Gaunpalika,Hill,4,26.98657,87.58197
+Province No. 1,,Yangbarak Gaunpalika,Hill,4,27.29774,87.96135
+Province No. 1,,Chulachuli Gaunpalika,Hill,4,26.76743,87.70874
+Province No. 1,,Deumai Municipality,Hill,4,26.9169,87.83473
+Province No. 1,,Fakfokathum Gaunpalika,Hill,4,26.96178,87.7568
+Province No. 1,,Illam Municipality,Hill,4,26.92604,87.91604
+Province No. 1,,Mai Municipality,Hill,4,26.77572,87.86977
+Province No. 1,,Mai Jogmai Gaunpalika,Hill,4,26.95982,88.01682
+Province No. 1,,Mangsebung Gaunpalika,Hill,4,26.82373,87.7341
+Province No. 1,,Rong Gaunpalika,Hill,4,26.79829,88.07558
+Province No. 1,,Sandakpur Gaunpalika,Hill,4,27.04496,87.95856
+Province No. 1,,Suryodaya Municipality,Hill,4,26.87945,88.05651
+Province No. 1,,Arjundhara Municipality,Hill,4,26.71954,87.98759
+Province No. 1,,Barhadashi Gaunpalika,Hill,4,26.52734,87.93427
+Province No. 1,,Bhadrapur Municipality,Hill,2,26.52576,88.07493
+Province No. 1,,Birtamod Municipality,Hill,2,26.60353,88.00146
+Province No. 1,,Buddhashanti Gaunpalika,Hill,4,26.73544,88.07447
+Province No. 1,,Damak Municipality,Hill,2,26.66177,87.67226
+Province No. 1,,Gauradaha Municipality,Hill,3,26.53634,87.71585
+Province No. 1,,Gauriganj Gaunpalika,Hill,3,26.47453,87.75703
+Province No. 1,,Haldibari Gaunpalika,Hill,4,26.51402,88.00117
+Province No. 1,,Jhapa Gaunpalika,Hill,4,26.52053,87.87344
+Province No. 1,,Kachanakawal Gaunpalika,Hill,4,26.43271,87.99599
+Province No. 1,,Kamal Gaunpalika,Hill,4,26.5993,87.73226
+Province No. 1,,Kankai Municipality,Hill,4,26.63175,87.9098
+Province No. 1,,Mechinagar Municipality,Hill,2,26.67216,88.11197
+Province No. 1,,Shivasatakshi Municipality,Hill,4,26.61697,87.83108
+Province No. 1,,Belbari Municipality,Hill,4,26.61608,87.43381
+Province No. 1,,Biratnagar Metropolitian City,Hill,1,26.45152,87.28421
+Province No. 1,,Budhiganga Gaunpalika,Hill,4,26.55992,87.30131
+Province No. 1,,Dhanapalthan Gaunpalika,Hill,4,26.47005,87.40604
+Province No. 1,,Gramthan Gaunpalika,Hill,4,26.55156,87.36026
+Province No. 1,,Jahada Gaunpalika,Hill,4,26.42281,87.33116
+Province No. 1,,Kanepokhari Gaunpalika,Hill,4,26.58603,87.50327
+Province No. 1,,Katahari Gaunpalika,Hill,4,26.49627,87.35533
+Province No. 1,,Kerabari Gaunpalika,Hill,4,26.7923,87.4203
+Province No. 1,,Letang Municipality,Hill,4,26.76426,87.5223
+Province No. 1,,Miklajung Gaunpalika,Hill,4,26.78706,87.61781
+Province No. 1,,Pathari Shanishchare Municipality,Hill,4,26.6056,87.56289
+Province No. 1,,Rangeli Municipality,Hill,4,26.50016,87.47586
+Province No. 1,,Ratuwamai Municipality,Hill,4,26.49393,87.61216
+Province No. 1,,Sundarharaicha Municipality,Hill,4,26.65525,87.35197
+Province No. 1,,Sunwarshi Municipality,Hill,4,26.4968,87.55548
+Province No. 1,,Urlabari Municipality,Hill,4,26.64565,87.62355
+Province No. 1,,Baraha Municipality,Hill,4,26.74616,87.13154
+Province No. 1,,Barju Gaunpalika,Hill,4,26.4695,87.20613
+Province No. 1,,Bhokraha Narsingh Gaunpalika,Hill,4,26.59356,87.10537
+Province No. 1,,Dewangunj Gaunpalika,Hill,4,26.46882,87.15205
+Province No. 1,,Dharan Sub-Metropolitian City,Hill,2,26.80633,87.27712
+Province No. 1,,Duhabi Municipality,Hill,4,26.54756,87.24606
+Province No. 1,,Gadhi Gaunpalika,Hill,4,26.56094,87.20486
+Province No. 1,,Harinagar Gaunpalika,Hill,4,26.50565,87.12703
+Province No. 1,,Inaruwa Municipality,Hill,3,26.60565,87.16348
+Province No. 1,,Itahari Sub-Metropolitian City,Hill,2,26.66775,87.26703
+Province No. 1,,Koshi Gaunpalika,Hill,4,26.56191,86.99675
+Province No. 1,,Ramdhuni Municipality,Hill,4,26.68791,87.18373
+1,SUNSARI,Koshi Tappu Wildlife Reserve,Terai,4,26.65456,87.01572
+Province No. 1,,Chaubise Gaunpalika,Hill,4,26.90816,87.48992
+Province No. 1,,Chhathar Jorpati Gaunpalika,Hill,4,27.03108,87.38234
+Province No. 1,,Dhankuta Municipality,Hill,4,26.97736,87.33161
+Province No. 1,,Shahidbhumi Gaunpalika,Hill,4,26.94954,87.21684
+Province No. 1,,Mahalaxmi Municipality,Hill,3,27.13707,87.32801
+Province No. 1,,Pakhribas Municipality,Hill,4,27.05659,87.25843
+Province No. 1,,Sangurigadhi Gaunpalika,Hill,4,26.89836,87.29765
+Province No. 1,,Aatharai Gaunpalika,Hill,4,27.2131,87.65341
+Province No. 1,,Chhathar Gaunpalika,Hill,4,27.04205,87.48058
+Province No. 1,,Laligurans Municipality,Hill,4,27.12473,87.46026
+Province No. 1,,Menchhayayem Gaunpalika,Hill,4,27.24145,87.52844
+Province No. 1,,Myanglung Municipality,Hill,4,27.13782,87.53193
+Province No. 1,,Phedap Gaunpalika,Hill,4,27.18481,87.58777
+Province No. 1,,Bhotkhola Gaunpalika,Hill,4,27.76853,87.44734
+Province No. 1,,Chainapur Municipality,Hill,4,27.29662,87.34162
+Province No. 1,,Chichila Gaunpalika,Hill,4,27.48082,87.2262
+Province No. 1,,Dharmadevi Municipality,Hill,4,27.20479,87.34303
+Province No. 1,,Khandabari Municipality,Hill,4,27.37682,87.19986
+Province No. 1,,Madi Municipality,Hill,4,27.25695,87.41824
+Province No. 1,,Makalu Gaunpalika,Hill,4,27.69025,87.23207
+Province No. 1,,Panchakhapan Municipality,Hill,4,27.35036,87.30073
+Province No. 1,,Sabhapokhari Gaunpalika,Hill,4,27.44014,87.34794
+Province No. 1,,Silichong Gaunpalika,Hill,4,27.55144,87.06081
+Province No. 1,,Aamchowk Gaunpalika,Hill,4,26.965,87.02385
+Province No. 1,,Arun Gaunpalika,Hill,4,27.19275,87.195
+Province No. 1,,Bhojpur Municipality,Hill,4,27.19814,87.06817
+Province No. 1,,Hatuwagadhi Gaunpalika,Hill,4,27.00146,87.13084
+Province No. 1,,Pauwa Dunma Gaunpalika,Hill,4,27.11894,87.15035
+Province No. 1,,Ramprasad Rai Gaunpalika,Hill,4,27.08168,87.03169
+Province No. 1,,Salpa Silichho Gaunpalika,Hill,4,27.40501,87.02345
+Province No. 1,,Shadananda Municipality,Hill,4,27.32647,87.11431
+Province No. 1,,Temkemaiyum Gaunpalika,Hill,4,27.20845,86.97073
+Province No. 1,,Thulung Dudhkoshi Gaunpalika,Hill,4,27.42956,86.70021
+Province No. 1,,Mapya Dudhkoshi Gaunpalika,Hill,4,27.54249,86.70235
+Province No. 1,,Khumbu Pasanglhamu Gaunpalika,Hill,4,27.87129,86.73273
+Province No. 1,,Likhu Pike Gaunpalika,Hill,4,27.55075,86.43704
+Province No. 1,,Mahakulung Gaunpalika,Hill,4,27.64535,86.90869
+Province No. 1,,Necha Salyan Gaunpalika,Hill,4,27.3732,86.61184
+Province No. 1,,Solu Dhudhakunda Municipality,Hill,4,27.55557,86.57304
+Province No. 1,,Sotang Gaunpalika,Hill,4,27.49685,86.79563
+Province No. 1,,Champadevi Gaunpalika,Hill,4,27.30746,86.29328
+Province No. 1,,Chishankhu Gadhi Gaunpalika,Hill,4,27.31231,86.61283
+Province No. 1,,Khiji Demba Gaunpalika,Hill,4,27.44712,86.36162
+Province No. 1,,Likhu Gaunpalika,Hill,4,27.37235,86.26865
+Province No. 1,,Manebhanjyang Gaunpalika,Hill,4,27.21785,86.46938
+Province No. 1,,Molung Gaunpalika,Hill,4,27.36241,86.43017
+Province No. 1,,Siddhicharan Municipality,Hill,4,27.32008,86.51693
+Province No. 1,,Sunkoshi Gaunpalika,Hill,4,27.27355,86.37108
+Province No. 1,,Aiselukharka Gaunpalika,Hill,4,27.36667,86.7651
+Province No. 1,,Baraha Pokhari Gaunpalika,Hill,4,26.94046,86.83317
+Province No. 1,,Diprung Chuichumma Gaunpalika,Hill,4,27.10369,86.79174
+Province No. 1,,Halesi Tuwachung Municipality,Hill,4,27.1649,86.60917
+Province No. 1,,Jante Dhunga Gaunpalika,Hill,4,26.9725,86.91277
+Province No. 1,,Kepilasgadhi Gaunpalika,Hill,4,27.34306,86.87894
+Province No. 1,,Khotehang Gaunpalika,Hill,4,27.04179,86.84245
+Province No. 1,,Rawa Besi Gaunpalika,Hill,4,27.27685,86.70682
+Province No. 1,,Diktel Rupakot Majhuwagadhi Municipality,Hill,4,27.23426,86.79953
+Province No. 1,,Sakela Gaunpalika,Hill,4,27.17118,86.87836
+Province No. 1,,Belaka Municipality,Hill,4,26.82733,87.03611
+Province No. 1,,Chaudandigadhi Municipality,Hill,4,26.80489,86.88135
+Province No. 1,,Katari Municipality,Hill,4,27.00188,86.37189
+Province No. 1,,Rautamai Gaunpalika,Hill,4,26.98074,86.66954
+Province No. 1,,Limchunbung Gaunpalika,Hill,4,27.08109,86.64117
+Province No. 1,,Tapli Gaunpalika,Hill,4,27.07891,86.54561
+Province No. 1,,Triyuga Municipality,Hill,4,26.7994,86.69582
+Province No. 1,,Udayapurgadhi Gaunpalika,Hill,4,26.91813,86.5371
+1,UDAYAPUR,Koshi Tappu Wildlife Reserve,Hill,4,26.71205,86.99924
+Madhesh Pradesh,,Agnisair Krishna Sabaran Gaunpalika,Hill,4,26.65414,86.79535
+Madhesh Pradesh,,Balan-Bihul Gaunpalika,Hill,4,26.57603,86.52843
+Madhesh Pradesh,,Rajgadh Gaunpalika,Hill,4,26.50763,86.67675
+Madhesh Pradesh,,Bishnupur Gaunpalika,Hill,4,26.51784,86.72565
+Madhesh Pradesh,,Bode Barsain Municipality,Hill,4,26.56103,86.57114
+Madhesh Pradesh,,Chhinnamasta Gaunpalika,Hill,4,26.46222,86.73982
+Madhesh Pradesh,,Dakneshwori Municipality,Hill,4,26.53355,86.63996
+Madhesh Pradesh,,Hanumannagar Kankalini Municipality,Hill,4,26.51077,86.88265
+Madhesh Pradesh,,Kanchanrup Municipality,Hill,4,26.64144,86.89365
+Madhesh Pradesh,,Khadak Municipality,Hill,4,26.63676,86.61004
+Madhesh Pradesh,,Mahadewa Gaunpalika,Hill,4,26.55338,86.81785
+Madhesh Pradesh,,Rajbiraj Municipality,Hill,3,26.53629,86.7664
+Madhesh Pradesh,,Rupani Gaunpalika,Hill,4,26.62959,86.73488
+Madhesh Pradesh,,Saptakoshi Municipality,Hill,4,26.71047,86.92511
+Madhesh Pradesh,,Shambhunath Municipality,Hill,4,26.63178,86.68128
+Madhesh Pradesh,,Surunga Municipality,Hill,4,26.69917,86.54482
+Madhesh Pradesh,,Tilathi Koiladi Gaunpalika,Hill,4,26.49037,86.80685
+Madhesh Pradesh,,Tirahut Gaunpalika,Hill,4,26.59101,86.8613
+2,SAPTARI,Koshi Tappu Wildlife Reserve,Terai,4,26.65328,86.97896
+Madhesh Pradesh,,Arnama Gaunpalika,Hill,4,26.69407,86.29163
+Madhesh Pradesh,,Aurahi Gaunpalika,Hill,4,26.65228,86.31413
+Madhesh Pradesh,,Bariyarpatti Gaunpalika,Hill,4,26.63591,86.37643
+Madhesh Pradesh,,Bhagawanpur Gaunpalika,Hill,4,26.59473,86.47287
+Madhesh Pradesh,,Bishnupur Gaunpalika,Hill,4,26.72799,86.25028
+Madhesh Pradesh,,Dhangadhimai Municipality,Hill,2,26.81768,86.41492
+Madhesh Pradesh,,Golbazar Municipality,Hill,4,26.80658,86.34302
+Madhesh Pradesh,,Kalyanpur Municipality,Hill,4,26.75503,86.20679
+Madhesh Pradesh,,Karjanha Municipality,Hill,4,26.87151,86.18268
+Madhesh Pradesh,,Lahan Municipality,Hill,3,26.7607,86.48631
+Madhesh Pradesh,,Laxmipur Patari Gaunpalika,Hill,4,26.67039,86.41542
+Madhesh Pradesh,,Mirchaiya Municipality,Hill,4,26.83439,86.2586
+Madhesh Pradesh,,Naraha Gaunpalika,Hill,4,26.77694,86.28551
+Madhesh Pradesh,,Nawarajpur Gaunpalika,Hill,4,26.61424,86.44164
+Madhesh Pradesh,,Sakhuwa Nankarkatti Gaunpalika,Hill,4,26.63263,86.47326
+Madhesh Pradesh,,Siraha Municipality,Hill,4,26.64294,86.21862
+Madhesh Pradesh,,Sukhipur Municipality,Hill,4,26.6935,86.35272
+Madhesh Pradesh,,Aurahi Gaunpalika,Hill,4,26.70913,86.01736
+Madhesh Pradesh,,Bateshwor Gaunpalika,Hill,4,26.87943,85.92692
+Madhesh Pradesh,,Bideha Municipality,Hill,4,26.67895,86.0554
+Madhesh Pradesh,,Chhireshwornath Municipality,Hill,4,26.84429,85.97492
+Madhesh Pradesh,,Dhanauji Gaunpalika,Hill,4,26.67649,85.98114
+Madhesh Pradesh,,Dhanushadham Municipality,Hill,4,26.87462,86.04759
+Madhesh Pradesh,,Ganeshman Charnath Municipality,Hill,4,26.93386,86.12473
+Madhesh Pradesh,,Hansapur Municipality,Hill,4,26.76186,86.03001
+Madhesh Pradesh,,Janak Nandini Gaunpalika,Hill,4,26.64492,86.1395
+Madhesh Pradesh,,Janakpurdham Sub-Metropolitian City,Hill,2,26.72864,85.93644
+Madhesh Pradesh,,Kamala Municipality,Hill,4,26.69936,86.15021
+Madhesh Pradesh,,Laxminiya Gaunpalika,Hill,4,26.79822,85.93661
+Madhesh Pradesh,,Mithila Municipality,Hill,4,26.98837,85.96572
+Madhesh Pradesh,,Mithila Bihari Municipality,Hill,4,26.79303,86.00135
+Madhesh Pradesh,,Mukhiyapatti Musaharmiya Gaunpalika,Hill,4,26.60689,85.88935
+Madhesh Pradesh,,Nagarain Municipality,Hill,4,26.64615,85.92522
+Madhesh Pradesh,,Sabaila Municipality,Hill,4,26.79893,86.10217
+Madhesh Pradesh,,Shahidnagar Municipality,Hill,4,26.73304,86.1072
+Madhesh Pradesh,,Aurahi Municipality,Hill,4,26.86678,85.80497
+Madhesh Pradesh,,Balawa Municipality,Hill,4,26.77101,85.82294
+Madhesh Pradesh,,Bardibas Municipality,Hill,4,27.02115,85.85483
+Madhesh Pradesh,,Bhangaha Municipality,Hill,4,26.84869,85.87649
+Madhesh Pradesh,,Ekadara Gaunpalika,Hill,4,26.68659,85.77078
+Madhesh Pradesh,,Gaushala Municipality,Hill,4,26.92998,85.77178
+Madhesh Pradesh,,Jaleshwor Municipality,Hill,4,26.65378,85.80746
+Madhesh Pradesh,,Loharpatti Municipality,Hill,4,26.77224,85.86815
+Madhesh Pradesh,,Mahottari Gaunpalika,Hill,4,26.69981,85.8166
+Madhesh Pradesh,,Manara Shisawa Municipality,Hill,4,26.71191,85.75424
+Madhesh Pradesh,,Matihani Municipality,Hill,4,26.64491,85.86404
+Madhesh Pradesh,,Pipara Gaunpalika,Hill,4,26.69988,85.8691
+Madhesh Pradesh,,Ram Gopalpur Municipality,Hill,4,26.81095,85.78273
+Madhesh Pradesh,,Samsi Gaunpalika,Hill,4,26.81165,85.75561
+Madhesh Pradesh,,Sonama Gaunpalika,Hill,4,26.87341,85.72613
+Madhesh Pradesh,,Bagmati Municipality,Hill,4,27.07691,85.47785
+Madhesh Pradesh,,Balara Municipality,Hill,4,26.79475,85.37122
+Madhesh Pradesh,,Barahathawa Municipality,Hill,4,26.98758,85.46581
+Madhesh Pradesh,,Basbariya Gaunpalika,Hill,4,26.92537,85.44934
+Madhesh Pradesh,,Bishnu Gaunpalika,Hill,4,26.81606,85.47731
+Madhesh Pradesh,,Brahmapuri Gaunpalika,Hill,4,26.89575,85.6144
+Madhesh Pradesh,,Chakraghatta Gaunpalika,Hill,4,26.9006,85.51147
+Madhesh Pradesh,,Chandranagar Gaunpalika,Hill,4,26.93841,85.60438
+Madhesh Pradesh,,Dhanakaul Gaunpalika,Hill,4,26.8809,85.40414
+Madhesh Pradesh,,Godaita Municipality,Hill,4,26.83699,85.44458
+Madhesh Pradesh,,Haripur Municipality,Hill,4,27.00852,85.54848
+Madhesh Pradesh,,Haripurwa Municipality,Hill,4,26.91918,85.69507
+Madhesh Pradesh,,Hariwan Municipality,Hill,4,27.10413,85.57636
+Madhesh Pradesh,,Ishworpur Municipality,Hill,4,27.03573,85.7197
+Madhesh Pradesh,,Kabilashi Municipality,Hill,4,26.9339,85.54553
+Madhesh Pradesh,,Kaudena Gaunpalika,Hill,4,26.85326,85.51058
+Madhesh Pradesh,,Lalbandi Municipality,Hill,4,27.10408,85.69232
+Madhesh Pradesh,,Malangawa Municipality,Hill,4,26.86017,85.55113
+Madhesh Pradesh,,Parsa Gaunpalika,Hill,4,26.87493,85.65757
+Madhesh Pradesh,,Ramnagar Gaunpalika,Hill,4,26.83937,85.38026
+Bagmati Pradesh,,Dudhouli Municipality,Hill,4,27.04102,86.22
+Bagmati Pradesh,,Ghyanglekha Gaunpalika,Hill,4,27.33524,85.79326
+Bagmati Pradesh,,Golanjor Gaunpalika,Hill,4,27.25374,86.06839
+Bagmati Pradesh,,Hariharpurgaghi Gaunpalika,Hill,4,27.24658,85.54422
+Bagmati Pradesh,,Kamalamai Municipality,Hill,4,27.18484,85.94362
+Bagmati Pradesh,,Marin Gaunpalika,Hill,4,27.25459,85.6949
+Bagmati Pradesh,,Phikkal Gaunpalika,Hill,4,27.18786,86.2837
+Bagmati Pradesh,,Sunkoshi Gaunpalika,Hill,4,27.38102,85.88541
+Bagmati Pradesh,,Tinpatan Gaunpalika,Hill,4,27.13397,86.13566
+Bagmati Pradesh,,Doramba Gaunpalika,Hill,4,27.54453,85.92706
+Bagmati Pradesh,,Gokulganga Gaunpalika,Hill,4,27.58281,86.27176
+Bagmati Pradesh,,Khandadevi Gaunpalika,Hill,4,27.43209,85.93699
+Bagmati Pradesh,,Likhu Tamakoshi Gaunpalika,Hill,4,27.44091,86.18728
+Bagmati Pradesh,,Manthali  Municipality,Hill,4,27.40535,86.06747
+Bagmati Pradesh,,Ramechhap Municipality,Hill,4,27.32314,86.14596
+Bagmati Pradesh,,Sunapati Gaunpalika,Hill,4,27.49989,85.85634
+Bagmati Pradesh,,Umakunda Gaunpalika,Hill,4,27.63992,86.40341
+Bagmati Pradesh,,Baiteshwor Gaunpalika,Hill,4,27.63892,86.13104
+Bagmati Pradesh,,Bhimeshwor Municipality,Hill,4,27.67841,86.02204
+Bagmati Pradesh,,Bigu Gaunpalika,Hill,4,27.94892,86.15984
+Bagmati Pradesh,,Gaurishankar Gaunpalika,Hill,3,27.81866,86.34282
+Bagmati Pradesh,,Jiri Municipality,Hill,4,27.6659,86.29167
+Bagmati Pradesh,,Kalinchowk Gaunpalika,Hill,4,27.74698,86.09552
+Bagmati Pradesh,,Melung Gaunpalika,Hill,4,27.54554,86.04553
+Bagmati Pradesh,,Shailung Gaunpalika,Hill,4,27.61484,85.98889
+Bagmati Pradesh,,Tamakoshi Gaunpalika,Hill,4,27.54544,86.12349
+Bagmati Pradesh,,Balephi Gaunpalika,Hill,4,27.78308,85.81077
+Bagmati Pradesh,,Bahrabise Municipality,Hill,4,27.82358,85.90601
+Bagmati Pradesh,,Bhotekoshi Gaunpalika,Hill,4,27.92731,85.94261
+Bagmati Pradesh,,Choutara Sangachowkgadhi Municipality,Hill,4,27.75266,85.71875
+Bagmati Pradesh,,Helambu Gaunpalika,Hill,4,27.99843,85.53084
+Bagmati Pradesh,,Indrawoti Gaunpalika,Hill,4,27.78633,85.64777
+Bagmati Pradesh,,Jugal Gaunpalika,Hill,4,28.00611,85.78825
+Bagmati Pradesh,,Lisankhu Pakhar Gaunpalika,Hill,4,27.67321,85.87792
+Bagmati Pradesh,,Melanchi Municipality,Hill,4,27.82194,85.54723
+Bagmati Pradesh,,Panchpokhari Thangpal Gaunpalika,Hill,4,28.02246,85.64156
+Bagmati Pradesh,,Sunkoshi Gaunpalika,Hill,4,27.70794,85.80645
+Bagmati Pradesh,,Tripurasundari Gaunpalika,Hill,3,27.75224,85.94922
+Bagmati Pradesh,,Banepa Municipality,Hill,3,27.64899,85.51878
+Bagmati Pradesh,,Bethanchowk Gaunpalika,Hill,4,27.50419,85.49898
+Bagmati Pradesh,,Bhumlu Gaunpalika,Hill,4,27.63826,85.73383
+Bagmati Pradesh,,Chauri Deurali Gaunpalika,Hill,4,27.57829,85.81136
+Bagmati Pradesh,,Dhulikhel Municipality,Hill,3,27.6223,85.57265
+Bagmati Pradesh,,Khanikhola Gaunpalika,Hill,4,27.4205,85.49307
+Bagmati Pradesh,,Mahabharat Gaunpalika,Hill,4,27.388,85.61302
+Bagmati Pradesh,,Mandan Deupur Municipality,Hill,4,27.70589,85.60839
+Bagmati Pradesh,,Namobuddha Municipality,Hill,4,27.54849,85.64478
+Bagmati Pradesh,,Panauti Municipality,Hill,4,27.58174,85.47968
+Bagmati Pradesh,,Panchkhal Municipality,Hill,4,27.63501,85.64564
+Bagmati Pradesh,,Roshi Gaunpalika,Hill,4,27.47445,85.67082
+Bagmati Pradesh,,Temal Gaunpalika,Hill,4,27.5132,85.75595
+Bagmati Pradesh,,Bagmati Gaunpalika,Hill,4,27.48668,85.31122
+Bagmati Pradesh,,Godawari Municipality,Hill,3,27.58406,85.32959
+Bagmati Pradesh,,Konjyosom Gaunpalika,Hill,4,27.52575,85.35159
+Bagmati Pradesh,,Lalitpur Metropolitian City,Hill,1,27.64449,85.31794
+Bagmati Pradesh,,Mahalaxmi Municipality,Hill,3,27.63275,85.38517
+Bagmati Pradesh,,Mahankal Gaunpalika,Hill,4,27.47558,85.40184
+Bagmati Pradesh,,Bhaktapur Municipality,Hill,2,27.67647,85.43284
+Bagmati Pradesh,,Changunarayan Municipality,Hill,4,27.69712,85.46056
+Bagmati Pradesh,,Madhyapur Thimi Municipality,Hill,2,27.68339,85.38162
+Bagmati Pradesh,,Suryabinayak Municipality,Hill,4,27.64983,85.42726
+Bagmati Pradesh,,Budhanilkhantha Municipality,Hill,4,27.7669,85.36274
+Bagmati Pradesh,,Chandragiri Municipality,Hill,4,27.68886,85.23609
+Bagmati Pradesh,,Dakshinkali Municipality,Hill,4,27.61395,85.26526
+Bagmati Pradesh,,Gokarneshwor Municipality,Hill,4,27.7655,85.41531
+Bagmati Pradesh,,Kageshwori Manahara Municipality,Hill,4,27.72864,85.41374
+Bagmati Pradesh,,Kathmandu Metropolitian City,Hill,1,27.71146,85.32974
+Bagmati Pradesh,,Kirtipur Municipality,Hill,4,27.66856,85.27748
+Bagmati Pradesh,,Nagarjun Municipality,Hill,4,27.72811,85.26717
+Bagmati Pradesh,,Shankharapur Municipality,Hill,4,27.75021,85.49811
+Bagmati Pradesh,,Tarakeshwor Municipality,Hill,3,27.77697,85.30029
+Bagmati Pradesh,,Tokha Municipality,Hill,3,27.77393,85.33086
+Bagmati Pradesh,,Belkotgadhi Municipality,Hill,4,27.82473,85.11558
+Bagmati Pradesh,,Bidur Municipality,Hill,3,27.92739,85.13692
+Bagmati Pradesh,,Dupcheshwor Gaunpalika,Hill,4,27.94278,85.43311
+Bagmati Pradesh,,Kakani Gaunpalika,Hill,4,27.81312,85.22907
+Bagmati Pradesh,,Kispang Gaunpalika,Hill,4,28.02763,85.13055
+Bagmati Pradesh,,Likhu Gaunpalika,Hill,4,27.88955,85.23183
+Bagmati Pradesh,,Myagang Gaunpalika,Hill,4,27.98796,85.05976
+Bagmati Pradesh,,Panchakanya Gaunpalika,Hill,4,27.89652,85.31721
+Bagmati Pradesh,,Shivapuri Gaunpalika,Hill,4,27.85013,85.37551
+Bagmati Pradesh,,Suryagadhi Gaunpalika,Hill,4,27.94583,85.25519
+Bagmati Pradesh,,Tadi Gaunpalika,Hill,4,27.95067,85.32411
+Bagmati Pradesh,,Tarakeshwor Gaunpalika,Hill,3,27.87965,85.03786
+Bagmati,NUWAKOT,Shivapuri Watershed and Wildlife Reserve,Hill,4,27.81866,85.36091
+Bagmati,NUWAKOT,Langtang National Park,Hill,4,28.01816,85.4459
+Bagmati Pradesh,,Gosaikunda Gaunpalika,Hill,4,28.20918,85.52043
+Bagmati Pradesh,,Shuva Kalika Gaunpalika,Hill,4,28.01487,85.22546
+Bagmati Pradesh,,Naukunda Gaunpalika,Hill,4,28.02026,85.29919
+Bagmati Pradesh,,Aamachhodingmo Gaunpalika,Hill,4,28.21992,85.24695
+Bagmati Pradesh,,Uttargaya Gaunpalika,Hill,4,28.0653,85.18928
+Bagmati Pradesh,,Benighat Rorang Gaunpalika,Hill,3,27.7566,84.76872
+Bagmati Pradesh,,Dhunibenshi Municipality,Hill,4,27.73812,85.194
+Bagmati Pradesh,,Gajuri Gaunpalika,Hill,4,27.75793,84.90829
+Bagmati Pradesh,,Galchhi Gaunpalika,Hill,4,27.79462,84.99771
+Bagmati Pradesh,,Ganga Jamuna Gaunpalika,Hill,4,28.08926,84.92477
+Bagmati Pradesh,,Jwalamukhi Gaunpalika,Hill,4,27.92484,84.79292
+Bagmati Pradesh,,Khaniyabas Gaunpalika,Hill,4,28.08108,85.0398
+Bagmati Pradesh,,Netrawati Dabjong Gaunpalika,Hill,4,27.98779,84.97069
+Bagmati Pradesh,,Nilkhantha Municipality,Hill,4,27.9141,84.9245
+Bagmati Pradesh,,Rubi Valley Gaunpalika,Hill,4,28.21878,85.08366
+Bagmati Pradesh,,Siddhalek Gaunpalika,Hill,4,27.83797,84.86014
+Bagmati Pradesh,,Thakre Gaunpalika,Hill,4,27.74018,85.06747
+Bagmati Pradesh,,Tripurasundari Gaunpalika,Hill,3,28.01457,84.8515
+Bagmati Pradesh,,Bagmati Gaunpalika,Hill,4,27.29645,85.41475
+Bagmati Pradesh,,Bakaiya Gaunpalika,Hill,4,27.33127,85.26068
+Bagmati Pradesh,,Bhimphedi Gaunpalika,Hill,4,27.52166,85.11602
+Bagmati Pradesh,,Hetauda Sub-Metropolitian City,Hill,2,27.40962,85.03431
+Bagmati Pradesh,,Indrasarowar Gaunpalika,Hill,4,27.59892,85.19697
+Bagmati Pradesh,,Kailash Gaunpalika,Hill,4,27.60675,84.94937
+Bagmati Pradesh,,Makawanpurgadhi Gaunpalika,Hill,4,27.43708,85.14467
+Bagmati Pradesh,,Manahari Gaunpalika,Hill,4,27.48186,84.84404
+Bagmati Pradesh,,Raksirang Gaunpalika,Hill,4,27.59654,84.84307
+Bagmati Pradesh,,Thaha Municipality,Hill,4,27.65093,85.08986
+Bagmati,MAKAWANPUR,Parsa Wildlife Reserve,Hill,4,27.49247,84.76799
+Bagmati,MAKAWANPUR,Chitawan National Park,Hill,4,27.48549,84.7065
+Madhesh Pradesh,,Boudhimai Municipality,Hill,4,26.89081,85.21337
+Madhesh Pradesh,,Brindaban Municipality,Hill,4,27.03587,85.36974
+Madhesh Pradesh,,Chandrapur Municipality,Hill,4,27.13131,85.37058
+Madhesh Pradesh,,Dewahi Gonahi Municipality,Hill,4,26.92559,85.26252
+Madhesh Pradesh,,Durga Bhagawati Gaunpalika,Hill,4,26.83599,85.32127
+Madhesh Pradesh,,Gadhimai Municipality,Hill,4,26.94518,85.37038
+Madhesh Pradesh,,Garuda Municipality,Hill,4,26.95844,85.32394
+Madhesh Pradesh,,Gaur Municipality,Hill,3,26.77813,85.27631
+Madhesh Pradesh,,Gujara Municipality,Hill,4,27.10869,85.27892
+Madhesh Pradesh,,Ishanath Municipality,Hill,4,26.79387,85.2226
+Madhesh Pradesh,,Katahariya Municipality,Hill,4,26.99656,85.25137
+Madhesh Pradesh,,Madhav Narayan Municipality,Hill,4,26.89213,85.33426
+Madhesh Pradesh,,Maulapur Municipality,Hill,4,26.93464,85.20331
+Madhesh Pradesh,,Paroha Municipality,Hill,4,26.85249,85.23861
+Madhesh Pradesh,,Phatuwa Bijayapur Municipality,Hill,4,27.02113,85.20429
+Madhesh Pradesh,,Rajdevi Municipality,Hill,4,26.77911,85.31851
+Madhesh Pradesh,,Rajpur Municipality,Hill,4,26.8122,85.25108
+Madhesh Pradesh,,Yamunamai Gaunpalika,Hill,4,26.84362,85.30063
+Madhesh Pradesh,,Aadarsha Kotwal Gaunpalika,Hill,4,26.93988,85.13807
+Madhesh Pradesh,,Baragadhi Gaunpalika,Hill,4,26.99735,85.14212
+Madhesh Pradesh,,Bishrampur Gaunpalika,Hill,4,26.9916,84.91225
+Madhesh Pradesh,,Devtal Gaunpalika,Hill,4,26.94747,85.00913
+Madhesh Pradesh,,Jitpur Simara Sub-Metropolitian City,Hill,4,27.18762,85.01065
+Madhesh Pradesh,,Kalaiya Sub-Metropolitian City,Hill,3,27.02929,85.01036
+Madhesh Pradesh,,Karaiyamai Gaunpalika,Hill,4,27.02837,85.09799
+Madhesh Pradesh,,Kolhabi Municipality,Hill,4,27.07194,85.15007
+Madhesh Pradesh,,Mahagadhimai Municipality,Hill,4,26.97725,85.05867
+Madhesh Pradesh,,Nijagadh Municipality,Hill,4,27.25009,85.1471
+Madhesh Pradesh,,Pacharauta Municipality,Hill,4,26.90313,85.08105
+Madhesh Pradesh,,Parawanipur Gaunpalika,Hill,4,27.05398,84.93655
+Madhesh Pradesh,,Pheta Gaunpalika,Hill,4,27.00285,84.94538
+Madhesh Pradesh,,Prasauni Gaunpalika,Hill,4,27.04618,84.95548
+Madhesh Pradesh,,Simroungadh Municipality,Hill,4,26.89655,85.14227
+Madhesh Pradesh,,Subarna Gaunpalika,Hill,4,26.92678,85.0455
+2,BARA,Parsa Wildlife Reserve,Terai,4,27.27849,84.96917
+Madhesh Pradesh,,Bahudarmai Municipality,Hill,4,27.08152,84.82866
+Madhesh Pradesh,,Bindabasini Gaunpalika,Hill,4,27.03446,84.7962
+Madhesh Pradesh,,Birgunj Metropolitian City,Hill,1,27.09623,84.90063
+Madhesh Pradesh,,Chhipaharmai Gaunpalika,Hill,4,27.06838,84.67398
+Madhesh Pradesh,,Dhobini Gaunpalika,Hill,4,27.09348,84.69434
+Madhesh Pradesh,,Jagarnathpur Gaunpalika,Hill,4,27.14358,84.72928
+Madhesh Pradesh,,Jirabhawani Gaunpalika,Hill,4,27.19984,84.72854
+Madhesh Pradesh,,Kalikamai Gaunpalika,Hill,4,27.07016,84.72708
+Madhesh Pradesh,,Pakaha Mainpur Gaunpalika,Hill,4,27.03213,84.73405
+Madhesh Pradesh,,Parsagadhi Municipality,Hill,4,27.1582,84.88942
+Madhesh Pradesh,,Paterwa Sugauli Gaunpalika,Hill,4,27.17979,84.78651
+Madhesh Pradesh,,Pokhariya Municipality,Hill,4,27.07965,84.76494
+Madhesh Pradesh,,Sakhuwa Prasauni Gaunpalika,Hill,4,27.16021,84.82529
+Madhesh Pradesh,,Thori Gaunpalika,Hill,4,27.30539,84.63516
+2,PARSA,Parsa Wildlife Reserve,Terai,4,27.35469,84.81735
+2,PARSA,Chitawan National Park,Terai,4,27.41346,84.63937
+Bagmati Pradesh,,Bharatpur Metropolitian City,Hill,1,27.66047,84.38979
+Bagmati Pradesh,,Ichchha Kamana Gaunpalika,Hill,4,27.79713,84.59655
+Bagmati Pradesh,,Kalika Municipality,Hill,4,27.70431,84.58218
+Bagmati Pradesh,,Khairahani Municipality,Hill,4,27.60531,84.57364
+Bagmati Pradesh,,Madi Municipality,Hill,4,27.4222,84.37554
+Bagmati Pradesh,,Rapti Municipality,Hill,4,27.64683,84.6925
+Bagmati Pradesh,,Ratnanagar Municipality,Hill,4,27.61699,84.51498
+Bagmati,CHITAWAN,Chitawan National Park,Hill,4,27.51744,84.30751
+Gandaki Pradesh,,Aarughat Gaunpalika,Hill,4,28.11805,84.85227
+Gandaki Pradesh,,Ajirkot Gaunpalika,Hill,4,28.23051,84.68395
+Gandaki Pradesh,,Bhimsenthapa Gaunpalika,Hill,4,28.01072,84.73866
+Gandaki Pradesh,,Chumanubri Gaunpalika,Hill,4,28.55138,84.84949
+Gandaki Pradesh,,Dharche Gaunpalika,Hill,4,28.31449,84.93831
+Gandaki Pradesh,,Gandaki Gaunpalika,Hill,4,27.86119,84.71204
+Gandaki Pradesh,,Gorkha Municipality,Hill,4,27.96767,84.58847
+Gandaki Pradesh,,Palungtar Municipality,Hill,4,28.01044,84.50162
+Gandaki Pradesh,,Shahid Lakhan Gaunpalika,Hill,4,27.92844,84.6387
+Gandaki Pradesh,,Siranchowk Gaunpalika,Hill,4,28.0901,84.59796
+Gandaki Pradesh,,Barpak Sulikot Gaunpalika,Hill,4,28.18419,84.73385
+Gandaki Pradesh,,Bensishahar Municipality,Hill,4,28.21699,84.38111
+Gandaki Pradesh,,Dordi Gaunpalika,Hill,4,28.27221,84.53157
+Gandaki Pradesh,,Dudhapokhari Gaunpalika,Hill,4,28.20729,84.57786
+Gandaki Pradesh,,Kwhola Sothar Gaunpalika,Hill,4,28.28941,84.25911
+Gandaki Pradesh,,Madhya Nepal Municipality,Hill,4,28.15427,84.26176
+Gandaki Pradesh,,Marshyangdi Gaunpalika,Hill,4,28.37335,84.40284
+Gandaki Pradesh,,Rainas Municipality,Hill,4,28.11114,84.49525
+Gandaki Pradesh,,Sundarbazar Municipality,Hill,4,28.15721,84.36727
+Gandaki Pradesh,,Aanbu Khaireni Gaunpalika,Hill,4,27.88269,84.48302
+Gandaki Pradesh,,Bandipur Gaunpalika,Hill,4,27.91738,84.40026
+Gandaki Pradesh,,Bhanu Municipality,Hill,4,28.04517,84.39631
+Gandaki Pradesh,,Bhimad Municipality,Hill,4,27.95844,84.05863
+Gandaki Pradesh,,Byas Municipality,Hill,4,28.01287,84.29616
+Gandaki Pradesh,,Devghat Gaunpalika,Hill,4,27.80354,84.38414
+Gandaki Pradesh,,Ghiring Gaunpalika,Hill,4,27.89255,84.05922
+Gandaki Pradesh,,Myagde Gaunpalika,Hill,4,28.0004,84.16157
+Gandaki Pradesh,,Rhishing Gaunpalika,Hill,4,27.8905,84.2109
+Gandaki Pradesh,,Shuklagandaki Municipality,Hill,4,28.0663,84.06947
+Gandaki Pradesh,,Aandhikhola Gaunpalika,Hill,4,28.15651,83.80287
+Gandaki Pradesh,,Arjun Choupari Gaunpalika,Hill,4,28.10351,83.76213
+Gandaki Pradesh,,Bhirkot Municipality,Hill,4,28.03934,83.7778
+Gandaki Pradesh,,Biruwa Gaunpalika,Hill,4,28.00215,83.89883
+Gandaki Pradesh,,Chapakot Municipality,Hill,4,27.91661,83.86287
+Gandaki Pradesh,,Galyang Municipality,Hill,4,27.95443,83.68614
+Gandaki Pradesh,,Harinas Gaunpalika,Hill,4,27.98184,83.96151
+Gandaki Pradesh,,Kaligandaki Gaunpalika,Hill,4,27.94802,83.53831
+Gandaki Pradesh,,Phedikhola Gaunpalika,Hill,4,28.17228,83.86908
+Gandaki Pradesh,,Putalibazar Municipality,Hill,3,28.09865,83.89257
+Gandaki Pradesh,,Walling Municipality,Hill,4,27.98321,83.76578
+Gandaki Pradesh,,Annapurna Gaunpalika,Hill,4,28.4124,83.82464
+Gandaki Pradesh,,Machhapuchchhre Gaunpalika,Hill,4,28.42508,83.9602
+Gandaki Pradesh,,Madi Gaunpalika,Hill,4,28.35465,84.14205
+Gandaki Pradesh,,Pokhara Metropolitian City,Hill,1,28.20375,83.99675
+Gandaki Pradesh,,Rupa Gaunpalika,Hill,4,28.14127,84.17066
+Gandaki Pradesh,,Chame Gaunpalika,Hill,4,28.51866,84.25656
+Gandaki Pradesh,,Narpa Bhumi Gaunpalika,Hill,4,28.76286,84.2319
+Gandaki Pradesh,,Nason Gaunpalika,Hill,4,28.58502,84.41228
+Gandaki Pradesh,,Manang Ngisyang Gaunpalika,Hill,4,28.66302,84.03106
+Gandaki Pradesh,,Varagung Muktichhetra Gaunpalika,Hill,4,28.88373,83.75804
+Gandaki Pradesh,,Lo Ghekar Damodarkunda Gaunpalika,Hill,4,29.04217,83.9313
+Gandaki Pradesh,,Gharpajhong Gaunpalika,Hill,4,28.76323,83.72472
+Gandaki Pradesh,,Lomanthang Gaunpalika,Hill,4,29.1967,84.00334
+Gandaki Pradesh,,Thasang Gaunpalika,Hill,4,28.69091,83.61919
+Gandaki Pradesh,,Annapurna Gaunpalika,Hill,4,28.51436,83.70278
+Gandaki Pradesh,,Beni Municipality,Hill,3,28.35192,83.536
+Gandaki Pradesh,,Dhawalagiri Gaunpalika,Hill,4,28.60275,83.3582
+Gandaki Pradesh,,Malika Gaunpalika,Hill,4,28.42284,83.35746
+Gandaki Pradesh,,Mangala Gaunpalika,Hill,4,28.37879,83.45848
+Gandaki Pradesh,,Raghuganga Gaunpalika,Hill,4,28.51738,83.51996
+Gandaki,MYAGDI,Dhorpatan Hunting Reserve,Hill,4,28.6239,83.16122
+Gandaki Pradesh,,Bihadi Gaunpalika,Hill,4,28.0563,83.60491
+Gandaki Pradesh,,Jaljala Gaunpalika,Hill,4,28.32955,83.61892
+Gandaki Pradesh,,Kushma Municipality,Hill,4,28.23444,83.71024
+Gandaki Pradesh,,Mahashila Gaunpalika,Hill,4,28.08913,83.66976
+Gandaki Pradesh,,Modi Gaunpalika,Hill,4,28.29179,83.73341
+Gandaki Pradesh,,Paiyu Gaunpalika,Hill,4,28.04682,83.66593
+Gandaki Pradesh,,Phalebas Municipality,Hill,4,28.15309,83.68672
+Gandaki Pradesh,,Badigad Gaunpalika,Hill,4,28.27335,83.23626
+Gandaki Pradesh,,Baglung Municipality,Hill,3,28.24366,83.5986
+Gandaki Pradesh,,Bareng Gaunpalika,Hill,4,28.14704,83.47968
+Gandaki Pradesh,,Dhorpatan Municipality,Hill,4,28.38498,83.15775
+Gandaki Pradesh,,Galkot Municipality,Hill,4,28.23586,83.37833
+Gandaki Pradesh,,Jaimuni Municipality,Hill,4,28.16,83.58564
+Gandaki Pradesh,,Kathekhola Gaunpalika,Hill,4,28.26514,83.51918
+Gandaki Pradesh,,Nisikhola Gaunpalika,Hill,4,28.3797,83.02729
+Gandaki Pradesh,,Tamankhola Gaunpalika,Hill,4,28.43317,83.22905
+Gandaki Pradesh,,Tarakhola Gaunpalika,Hill,4,28.31296,83.40105
+Gandaki,BAGLUNG,Dhorpatan Hunting Reserve,Hill,4,28.53648,83.02276
+Lumbini Province,,Chandrakot Gaunpalika,Hill,4,28.10749,83.41048
+Lumbini Province,,Chhatrakot Gaunpalika,Hill,4,27.98258,83.35089
+Lumbini Province,,Dhurkot Gaunpalika,Hill,4,28.11727,83.14044
+Lumbini Province,,Gulmi Durbar Gaunpalika,Hill,4,28.03629,83.31376
+Lumbini Province,,Isma Gaunpalika,Hill,4,28.15516,83.21264
+Lumbini Province,,Kali Gandaki Gaunpalika,Hill,4,28.05243,83.54537
+Lumbini Province,,Madane Gaunpalika,Hill,4,28.17023,83.07983
+Lumbini Province,,Malika Gaunpalika,Hill,4,28.21859,83.14801
+Lumbini Province,,Musikot Municipality,Hill,4,28.17802,83.2801
+Lumbini Province,,Resunga Municipality,Hill,4,28.07139,83.2601
+Lumbini Province,,Ruruchhetra Gaunpalika,Hill,4,27.98227,83.42142
+Lumbini Province,,Satyawoti Gaunpalika,Hill,4,28.03049,83.47
+Lumbini Province,,Baganaskali Gaunpalika,Hill,4,27.88868,83.58674
+Lumbini Province,,Mathagadhi Gaunpalika,Hill,4,27.76087,83.65912
+Lumbini Province,,Nisdi Gaunpalika,Hill,4,27.7826,83.91326
+Lumbini Province,,Purbakhola Gaunpalika,Hill,4,27.82306,83.78257
+Lumbini Province,,Rainadevi Chhahara Gaunpalika,Hill,4,27.85364,83.3335
+Lumbini Province,,Rambha Gaunpalika,Hill,4,27.86588,83.6978
+Lumbini Province,,Rampur Municipality,Hill,4,27.85336,83.87778
+Lumbini Province,,Ribdikot Gaunpalika,Hill,4,27.86091,83.42579
+Lumbini Province,,Tansen Municipality,Hill,3,27.87449,83.51084
+Lumbini Province,,Tinau Gaunpalika,Hill,4,27.77031,83.48081
+Lumbini Province,,Bardaghat Municipality,Hill,2,27.55339,83.79369
+Lumbini Province,,Palhinandan Gaunpalika,Hill,4,27.47428,83.67422
+Lumbini Province,,Pratapapur Gaunpalika,Hill,4,27.44696,83.79179
+Lumbini Province,,Ramgram Municipality,Hill,2,27.52742,83.65431
+Lumbini Province,,Sarawal Gaunpalika,Hill,4,27.51115,83.73546
+Lumbini Province,,Sunawal Municipality,Hill,4,27.6105,83.66454
+Lumbini Province,,Susta Gaunpalika,Hill,4,27.44418,83.86151
+Lumbini Province,,Butwal Sub-Metropolitian City,Hill,2,27.68642,83.42824
+Lumbini Province,,Devdaha Municipality,Hill,2,27.63338,83.56289
+Lumbini Province,,Gaidahawa Gaunpalika,Hill,4,27.58466,83.27772
+Lumbini Province,,Kanchan Gaunpalika,Hill,4,27.63783,83.26652
+Lumbini Province,,Kotahimai Gaunpalika,Hill,4,27.45192,83.35348
+Lumbini Province,,Lumbini Sanskritik Municipality,Hill,4,27.48348,83.27087
+Lumbini Province,,Marchawari Gaunpalika,Hill,4,27.3728,83.35175
+Lumbini Province,,Mayadevi Gaunpalika,Hill,4,27.51515,83.36474
+Lumbini Province,,Om Satiya Gaunpalika,Hill,4,27.53346,83.51265
+Lumbini Province,,Rohini Gaunpalika,Hill,4,27.50569,83.5452
+Lumbini Province,,Sainamaina Municipality,Hill,4,27.71009,83.30204
+Lumbini Province,,Sammarimai Gaunpalika,Hill,4,27.39012,83.31061
+Lumbini Province,,Siddharthanagar Municipality,Hill,2,27.5086,83.45169
+Lumbini Province,,Siyari Gaunpalika,Hill,4,27.56566,83.40118
+Lumbini Province,,Suddhodhan Gaunpalika,Hill,4,27.62183,83.37595
+Lumbini Province,,Tilottama Municipality,Hill,4,27.59738,83.49452
+5,RUPANDEHI,Lumbini Sanskritik Development Area,Terai,4,27.48587,83.27823
+Lumbini Province,,Banganga Municipality,Hill,4,27.68427,83.16016
+Lumbini Province,,Bijayanagar Gaunpalika,Hill,4,27.65751,82.76455
+Lumbini Province,,Buddhabhumi Municipality,Hill,4,27.67807,82.99392
+Lumbini Province,,Kapilbastu Municipality,Hill,4,27.5613,83.0711
+Lumbini Province,,Krishnanagar Municipality,Hill,4,27.54068,82.81462
+Lumbini Province,,Maharajganj Municipality,Hill,4,27.54708,82.93984
+Lumbini Province,,Mayadevi Gaunpalika,Hill,4,27.5182,83.13215
+Lumbini Province,,Shivaraj Municipality,Hill,4,27.69227,82.85584
+Lumbini Province,,Shuddhodhan Gaunpalika,Hill,4,27.51625,83.19975
+Lumbini Province,,Yasodhara Gaunpalika,Hill,4,27.4948,83.03427
+Lumbini Province,,Bhumikasthan Municipality,Hill,4,27.98918,83.03766
+Lumbini Province,,Chhatradev Gaunpalika,Hill,4,27.99503,83.23137
+Lumbini Province,,Malarani Gaunpalika,Hill,4,28.06639,83.09445
+Lumbini Province,,Panini Gaunpalika,Hill,4,27.89657,83.24587
+Lumbini Province,,Sandhikharka Municipality,Hill,3,27.9714,83.14093
+Lumbini Province,,Shitaganga Municipality,Hill,4,27.83611,83.01981
+Lumbini Province,,Aairawati Gaunpalika,Hill,4,27.99132,82.92564
+Lumbini Province,,Gaumukhi Gaunpalika,Hill,4,28.24904,83.01789
+Lumbini Province,,Jhimaruk Gaunpalika,Hill,4,28.14358,82.98807
+Lumbini Province,,Mallarani Gaunpalika,Hill,4,28.07446,82.9067
+Lumbini Province,,Mandavi Gaunpalika,Hill,4,28.04923,82.76013
+Lumbini Province,,Naubahini Gaunpalika,Hill,4,28.24455,82.91434
+Lumbini Province,,Pyuthan Municipality,Hill,4,28.11894,82.86695
+Lumbini Province,,Sarumarani Gaunpalika,Hill,4,27.94466,82.83655
+Lumbini Province,,Sworgadwari Municipality,Hill,4,28.13387,82.69345
+Lumbini Province,,Pariwartan Gaunpalika,Hill,4,28.47113,82.55863
+Lumbini Province,,Lungri Gaunpalika,Hill,4,28.27178,82.81827
+Lumbini Province,,Madi Gaunpalika,Hill,4,28.40149,82.50438
+Lumbini Province,,Rolpa Municipality,Hill,4,28.32171,82.63265
+Lumbini Province,,Runtigadhi Gaunpalika,Hill,4,28.18163,82.5249
+Lumbini Province,,Sunil Smriti Gaunpalika,Hill,4,28.44263,82.42308
+Lumbini Province,,Sunchhahari Gaunpalika,Hill,4,28.37755,82.8225
+Lumbini Province,,Gangadev Gaunpalika,Hill,4,28.25673,82.70894
+Lumbini Province,,Thawang Gaunpalika,Hill,4,28.46372,82.74626
+Lumbini Province,,Tribeni Gaunpalika,Hill,3,28.29714,82.47422
+Karnali Pradesh,,Aathabisakot Municipality,Hill,4,28.82393,82.49059
+Karnali Pradesh,,Banphikot Gaunpalika,Hill,4,28.70504,82.49325
+Karnali Pradesh,,Chaurjahari Municipality,Hill,4,28.63241,82.27298
+Karnali Pradesh,,Musikot Municipality,Hill,4,28.61222,82.47539
+Karnali Pradesh,,Sanibheri Gaunpalika,Hill,4,28.67734,82.33849
+Karnali Pradesh,,Tribeni Gaunpalika,Hill,3,28.57026,82.41819
+Karnali Pradesh,,Bagachour Municipality,Hill,4,28.47555,82.33097
+Karnali Pradesh,,Banagad Kupinde Municipality,Hill,4,28.4908,82.05704
+Karnali Pradesh,,Chhatreshwori Gaunpalika,Hill,4,28.35155,82.28565
+Karnali Pradesh,,Darma Gaunpalika,Hill,4,28.55247,82.31322
+Karnali Pradesh,,Siddha Kumakh Gaunpalika,Hill,4,28.46256,82.18334
+Karnali Pradesh,,Kalimati Gaunpalika,Hill,4,28.30002,81.95402
+Karnali Pradesh,,Kapurkot Gaunpalika,Hill,4,28.25308,82.36673
+Karnali Pradesh,,Kumakh Gaunpalika,Hill,4,28.56284,82.19283
+Karnali Pradesh,,Sharada Municipality,Hill,4,28.38561,82.16568
+Karnali Pradesh,,Tribeni Gaunpalika,Hill,3,28.28486,82.23251
+Lumbini Province,,Babai Gaunpalika,Hill,4,28.19673,82.04552
+Lumbini Province,,Bangalachuli Gaunpalika,Hill,4,27.98648,82.6594
+Lumbini Province,,Dangisharan Gaunpalika,Hill,4,28.087,82.18069
+Lumbini Province,,Gadhawa Gaunpalika,Hill,4,27.77384,82.62346
+Lumbini Province,,Ghorahi Sub-Metropolitian City,Hill,2,28.02718,82.48706
+Lumbini Province,,Lamahi Municipality,Hill,4,27.91894,82.4219
+Lumbini Province,,Rajpur Gaunpalika,Hill,4,27.8658,82.3002
+Lumbini Province,,Rapti Gaunpalika,Hill,4,27.87342,82.70893
+Lumbini Province,,Shantinagar Gaunpalika,Hill,4,28.1679,82.18898
+Lumbini Province,,Tulsipur Sub-Metropolitian City,Hill,2,28.10323,82.30845
+Lumbini Province,,Baijanath Gaunpalika,Hill,4,28.23057,81.62674
+Lumbini Province,,Duduwa Gaunpalika,Hill,4,28.04297,81.70135
+Lumbini Province,,Janaki Gaunpalika,Hill,4,28.09329,81.60522
+Lumbini Province,,Khajura Gaunpalika,Hill,4,28.12696,81.56348
+Lumbini Province,,Kohalpur Municipality,Hill,3,28.21479,81.72205
+Lumbini Province,,Narainapur Gaunpalika,Hill,4,27.94172,81.85821
+Lumbini Province,,Nepalganj Sub-Metropolitian City,Hill,4,28.06858,81.65469
+Lumbini Province,,Rapti Sonari Gaunpalika,Hill,4,28.07111,81.92576
+Lumbini Province,,Badhaiyatal Gaunpalika,Hill,4,28.17489,81.49006
+Lumbini Province,,Bansgadhi Municipality,Hill,4,28.25806,81.53352
+Lumbini Province,,Bansgadhi Municipality,Hill,4,28.35919,81.71391
+Lumbini Province,,Barbardiya Municipality,Hill,4,28.31194,81.39371
+Lumbini Province,,Geruwa Gaunpalika,Hill,4,28.48753,81.20082
+Lumbini Province,,Gulariya Municipality,Hill,3,28.21138,81.35565
+Lumbini Province,,Madhuwan Municipality,Hill,4,28.36518,81.26009
+Lumbini Province,,Rajapur Municipality,Hill,4,28.43426,81.15517
+Lumbini Province,,Thakurbaba Municipality,Hill,4,28.44636,81.29166
+5,BARDIYA,Bardiya National Park,Terai,4,28.46068,81.44297
+Karnali Pradesh,,Barahatal Gaunpalika,Hill,4,28.66339,81.46739
+Karnali Pradesh,,Bheriganga Municipality,Hill,4,28.46555,81.68125
+Karnali Pradesh,,Birendranagar Municipality,Hill,2,28.60861,81.65091
+Karnali Pradesh,,Chaukune Gaunpalika,Hill,4,28.86982,81.19757
+Karnali Pradesh,,Chingad Gaunpalika,Hill,4,28.61412,81.82853
+Karnali Pradesh,,Gurbhakot Municipality,Hill,4,28.42863,81.89321
+Karnali Pradesh,,Lekabeshi Municipality,Hill,4,28.5452,81.75441
+Karnali Pradesh,,Panchapuri Municipality,Hill,4,28.77894,81.3871
+Karnali Pradesh,,Simta Gaunpalika,Hill,4,28.5588,81.96037
+Karnali Pradesh,,Aathbis Municipality,Hill,4,29.01877,81.49893
+Karnali Pradesh,,Bhagawatimai Gaunpalika,Hill,4,28.79907,81.82357
+Karnali Pradesh,,Bhairabi Gaunpalika,Hill,4,28.94179,81.64444
+Karnali Pradesh,,Chamunda Bindrasaini Municipality,Hill,4,28.9311,81.56218
+Karnali Pradesh,,Dullu Municipality,Hill,4,28.83939,81.61419
+Karnali Pradesh,,Dungeshwor Gaunpalika,Hill,4,28.7514,81.7229
+Karnali Pradesh,,Gurans Gaunpalika,Hill,4,28.70766,81.68842
+Karnali Pradesh,,Mahabu Gaunpalika,Hill,4,28.94435,81.69416
+Karnali Pradesh,,Narayan Municipality,Hill,4,28.86073,81.74104
+Karnali Pradesh,,Naumule Gaunpalika,Hill,4,28.93557,81.82084
+Karnali Pradesh,,Thantikandh Gaunpalika,Hill,4,28.99622,81.549
+Karnali Pradesh,,Barekot Gaunpalika,Hill,4,28.98745,82.27945
+Karnali Pradesh,,Bheri Malika Municipality,Hill,4,28.69869,82.17462
+Karnali Pradesh,,Chhedagad Municipality,Hill,4,28.75193,82.0396
+Karnali Pradesh,,Junichande Gaunpalika,Hill,4,28.89485,81.98659
+Karnali Pradesh,,Kuse Gaunpalika,Hill,4,28.87134,82.13934
+Karnali Pradesh,,Shivalaya Gaunpalika,Hill,4,28.68554,81.93815
+Karnali Pradesh,,Nalgad Municipality,Hill,4,28.87229,82.36822
+Karnali Pradesh,,Chharka Tangsong Gaunpalika,Hill,4,28.99682,83.35376
+Karnali Pradesh,,Dolpo Buddha Gaunpalika,Hill,4,29.27992,83.27102
+Karnali Pradesh,,Jagadulla Gaunpalika,Hill,4,29.23874,82.63611
+Karnali Pradesh,,Kaike Gaunpalika,Hill,4,28.91735,83.05364
+Karnali Pradesh,,Mudkechula Gaunpalika,Hill,4,29.0501,82.51861
+Karnali Pradesh,,Shey Phoksundo Gaunpalika,Hill,4,29.40342,82.98933
+Karnali Pradesh,,Thulibheri Municipality,Hill,4,28.94364,82.87796
+Karnali Pradesh,,Tripurasundari Municipality,Hill,3,29.01569,82.75553
+Karnali Pradesh,,Chandannath Municipality,Hill,4,29.2967,82.15535
+Karnali Pradesh,,Guthichaur Gaunpalika,Hill,4,29.19921,82.37814
+Karnali Pradesh,,Hima Gaunpalika,Hill,4,29.27487,81.93935
+Karnali Pradesh,,Kanaka Sundari Gaunpalika,Hill,4,29.41744,82.0583
+Karnali Pradesh,,Patarasi Gaunpalika,Hill,4,29.37361,82.38126
+Karnali Pradesh,,Sinja Gaunpalika,Hill,4,29.34717,82.0199
+Karnali Pradesh,,Tatopani Gaunpalika,Hill,4,29.1304,82.11991
+Karnali Pradesh,,Tila Gaunpalika,Hill,4,29.18864,81.98865
+Karnali Pradesh,,Shuva Kalika Gaunpalika,Hill,4,29.08354,81.63273
+Karnali Pradesh,,Khandachakra Municipality,Hill,4,29.15189,81.67099
+Karnali Pradesh,,Mahawai Gaunpalika,Hill,4,29.05035,81.86017
+Karnali Pradesh,,Naraharinath Gaunpalika,Hill,4,29.22333,81.5316
+Karnali Pradesh,,Pachal Jharana Gaunpalika,Hill,4,29.24721,81.71742
+Karnali Pradesh,,Palata Gaunpalika,Hill,4,29.34417,81.83774
+Karnali Pradesh,,Raskot Municipality,Hill,4,29.27756,81.646
+Karnali Pradesh,,Sanni Tribeni Gaunpalika,Hill,3,29.27788,81.5951
+Karnali Pradesh,,Tilagupha Municipality,Hill,4,29.14292,81.86074
+Karnali Pradesh,,Chhayanath Rara Municipality,Hill,4,29.54225,82.15919
+Karnali Pradesh,,Khatyad Gaunpalika,Hill,4,29.51688,81.89745
+Karnali Pradesh,,Mugumakarmarog Gaunpalika,Hill,4,29.65946,82.54453
+Karnali Pradesh,,Soru Gaunpalika,Hill,4,29.6234,81.99434
+Karnali Pradesh,,Adanchuli Gaunpalika,Hill,4,29.69942,81.85641
+Karnali Pradesh,,Chankheli Gaunpalika,Hill,4,29.85801,82.24455
+Karnali Pradesh,,Kharpunath Gaunpalika,Hill,4,30.04259,82.03947
+Karnali Pradesh,,Namkha Gaunpalika,Hill,4,30.1732,81.59566
+Karnali Pradesh,,Sarkegad Gaunpalika,Hill,4,29.79514,81.9305
+Karnali Pradesh,,Simkot Gaunpalika,Hill,4,30.13075,81.90489
+Karnali Pradesh,,Tanjakot Gaunpalika,Hill,4,29.69581,81.76151
+Sudurpashchim Pradesh,,Badimalika Municipality,Hill,4,29.43729,81.48733
+Sudurpashchim Pradesh,,Budhiganga Municipality,Hill,4,29.35981,81.3168
+Sudurpashchim Pradesh,,Budhinanda Municipality,Hill,4,29.53255,81.61641
+Sudurpashchim Pradesh,,Khaptad Chhededaha Gaunpalika,Hill,4,29.40503,81.31057
+Sudurpashchim Pradesh,,Gaumul Gaunpalika,Hill,4,29.55105,81.44378
+Sudurpashchim Pradesh,,Himali Gaunpalika,Hill,4,29.73223,81.66895
+Sudurpashchim Pradesh,,Jagannath Gaunpalika,Hill,4,29.39222,81.65403
+Sudurpashchim Pradesh,,Swamikartik Khapar Gaunpalika,Hill,4,29.42547,81.75782
+Sudurpashchim Pradesh,,Tribeni Municipality,Hill,3,29.3323,81.42378
+Sudur Pashchim,BAJURA,Khaptad National Park,Mountain,4,29.39268,81.19854
+Sudurpashchim Pradesh,,Bitthadchir Gaunpalika,Hill,4,29.51474,80.83545
+Sudurpashchim Pradesh,,Bungal Municipality,Hill,4,29.66729,80.93671
+Sudurpashchim Pradesh,,Chhabis Pathibhara Gaunpalika,Hill,4,29.55349,81.06599
+Sudurpashchim Pradesh,,Durgathali Gaunpalika,Hill,4,29.53144,81.00257
+Sudurpashchim Pradesh,,Jayaprithbi Municipality,Hill,4,29.54045,81.20411
+Sudurpashchim Pradesh,,Saipal Gaunpalika,Hill,4,29.86046,81.30239
+Sudurpashchim Pradesh,,Kedarsyun Gaunpalika,Hill,4,29.51741,80.93121
+Sudurpashchim Pradesh,,Khaptad Chhanna Gaunpalika,Hill,4,29.45576,81.19013
+Sudurpashchim Pradesh,,Masta Gaunpalika,Hill,4,29.54236,81.28705
+Sudurpashchim Pradesh,,Surma Gaunpalika,Hill,4,29.68252,81.13253
+Sudurpashchim Pradesh,,Talkot Gaunpalika,Hill,4,29.67842,81.27975
+Sudurpashchim Pradesh,,Thalara Gaunpalika,Hill,4,29.45722,81.0261
+Sudur Pashchim,BAJHANG,Khaptad National Park,Mountain,4,29.42366,81.13159
+Sudurpashchim Pradesh,,Bannigadhi Jayagadh Gaunpalika,Hill,4,29.18931,81.29911
+Sudurpashchim Pradesh,,Chaurpati Gaunpalika,Hill,4,29.19745,81.12499
+Sudurpashchim Pradesh,,Dhakari Gaunpalika,Hill,4,28.98277,81.22903
+Sudurpashchim Pradesh,,Kamal bazar Municipality,Hill,4,29.06184,81.33816
+Sudurpashchim Pradesh,,Mangalsen Municipality,Hill,4,29.10613,81.23218
+Sudurpashchim Pradesh,,Mellekh Gaunpalika,Hill,4,29.26645,81.31978
+Sudurpashchim Pradesh,,Panchdebal Binayak Municipality,Hill,4,29.11019,81.45401
+Sudurpashchim Pradesh,,Ramaroshan Gaunpalika,Hill,4,29.19923,81.41724
+Sudurpashchim Pradesh,,Sanphebagar Municipality,Hill,4,29.26123,81.20824
+Sudurpashchim Pradesh,,Turmakhand Gaunpalika,Hill,4,28.89912,81.44059
+Sudur Pashchim,ACHHAM,Khaptad National Park,Hill,4,29.34356,81.1762
+Sudurpashchim Pradesh,,Aadarsha Gaunpalika,Hill,4,29.34655,80.87397
+Sudurpashchim Pradesh,,Badi Kedar Gaunpalika,Hill,4,29.01562,80.87438
+Sudurpashchim Pradesh,,Bogatan Phudsil Gaunpalika,Hill,4,29.05846,81.02539
+Sudurpashchim Pradesh,,Dipayal Silgadhi Municipality,Hill,3,29.26296,80.96583
+Sudurpashchim Pradesh,,Jorayal Gaunpalika,Hill,4,29.0998,80.69705
+Sudurpashchim Pradesh,,K.I. Singh Gaunpalika,Hill,4,29.17647,80.96759
+Sudurpashchim Pradesh,,Purbichouki Gaunpalika,Hill,4,29.26849,81.06101
+Sudurpashchim Pradesh,,Sayal Gaunpalika,Hill,4,29.37018,80.96691
+Sudurpashchim Pradesh,,Shikhar Municipality,Hill,4,29.24606,80.82331
+Sudur Pashchim,DOTI,Khaptad National Park,Hill,4,29.37281,81.11154
+Sudurpashchim Pradesh,,Bardagoriya Gaunpalika,Hill,4,28.67271,81.03817
+Sudurpashchim Pradesh,,Bhajani Municipality,Hill,4,28.52642,80.97085
+Sudurpashchim Pradesh,,Chure Gaunpalika,Hill,4,28.94045,80.69038
+Sudurpashchim Pradesh,,Dhangadhi Sub-Metropolitian City,Hill,2,28.71112,80.66211
+Sudurpashchim Pradesh,,Gauriganga Municipality,Hill,3,28.75492,80.77106
+Sudurpashchim Pradesh,,Ghodaghodi Municipality,Hill,4,28.69513,80.94387
+Sudurpashchim Pradesh,,Godawari Municipality,Hill,3,28.86002,80.57803
+Sudurpashchim Pradesh,,Janaki Gaunpalika,Hill,4,28.567,81.12686
+Sudurpashchim Pradesh,,Joshipur Gaunpalika,Hill,4,28.57444,81.027
+Sudurpashchim Pradesh,,Kailari Gaunpalika,Hill,4,28.61133,80.81763
+Sudurpashchim Pradesh,,Lamki Chuha Municipality,Hill,4,28.65042,81.14966
+Sudurpashchim Pradesh,,Mohanyal Gaunpalika,Hill,4,28.81233,81.03775
+Sudurpashchim Pradesh,,Tikapur Municipality,Hill,3,28.49026,81.08544
+Sudurpashchim Pradesh,,Bedkot Municipality,Hill,4,28.99049,80.26937
+Sudurpashchim Pradesh,,Belouri Municipality,Hill,4,28.7111,80.35532
+Sudurpashchim Pradesh,,Beldandi Gaunpalika,Hill,4,28.76937,80.26736
+Sudurpashchim Pradesh,,Bhimdatta Municipality,Hill,2,28.98572,80.18666
+Sudurpashchim Pradesh,,Krishnapur Municipality,Hill,4,28.86123,80.47905
+Sudurpashchim Pradesh,,Laljhadi Gaunpalika,Hill,4,28.75939,80.42566
+Sudurpashchim Pradesh,,Mahakali Municipality,Hill,4,28.89298,80.0984
+Sudurpashchim Pradesh,,Punarbas Municipality,Hill,4,28.66375,80.4746
+Sudurpashchim Pradesh,,Shuklaphanta Municipality,Hill,4,28.9235,80.37885
+Sudur Pashchim,KANCHANPUR,Shuklaphanta National Park,Terai,4,28.8977,80.2736
+Sudurpashchim Pradesh,,Ajayameru Gaunpalika,Hill,4,29.35491,80.50567
+Sudurpashchim Pradesh,,Aalital Gaunpalika,Hill,4,29.12198,80.51228
+Sudurpashchim Pradesh,,Amargadhi Municipality,Hill,4,29.29242,80.586
+Sudurpashchim Pradesh,,Bhageshwor Gaunpalika,Hill,4,29.2891,80.42458
+Sudurpashchim Pradesh,,Ganyapdhura Gaunpalika,Hill,4,29.25946,80.69012
+Sudurpashchim Pradesh,,Nawadurga Gaunpalika,Hill,4,29.35056,80.70478
+Sudurpashchim Pradesh,,Parashuram Municipality,Hill,4,29.12487,80.35522
+Sudurpashchim Pradesh,,Dasharathchand Municipality,Hill,4,29.53793,80.42922
+Sudurpashchim Pradesh,,Dilasaini Gaunpalika,Hill,4,29.66377,80.65758
+Sudurpashchim Pradesh,,Dogada Kedar Gaunpalika,Hill,4,29.59795,80.52984
+Sudurpashchim Pradesh,,Melauli Municipality,Hill,4,29.42678,80.42101
+Sudurpashchim Pradesh,,Pancheshwor Gaunpalika,Hill,4,29.44684,80.32412
+Sudurpashchim Pradesh,,Patan Municipality,Hill,4,29.44754,80.57559
+Sudurpashchim Pradesh,,Puchaundi Municipality,Hill,4,29.60281,80.69484
+Sudurpashchim Pradesh,,Shivanath Gaunpalika,Hill,4,29.38351,80.34473
+Sudurpashchim Pradesh,,Sigas Gaunpalika,Hill,4,29.45386,80.78157
+Sudurpashchim Pradesh,,Surnaya Gaunpalika,Hill,4,29.52504,80.6044
+Sudurpashchim Pradesh,,Apihimal Gaunpalika,Hill,4,29.85817,80.89061
+Sudurpashchim Pradesh,,Byas Gaunpalika,Hill,4,30.15845,80.8025
+Sudurpashchim Pradesh,,Duhun Gaunpalika,Hill,4,29.87915,80.61565
+Sudurpashchim Pradesh,,Lekam Gaunpalika,Hill,4,29.65971,80.4519
+Sudurpashchim Pradesh,,Mahakali Municipality,Hill,4,29.80309,80.52429
+Sudurpashchim Pradesh,,Malikarjun Gaunpalika,Hill,4,29.73299,80.43862
+Sudurpashchim Pradesh,,Marma Gaunpalika,Hill,4,29.74313,80.82493
+Sudurpashchim Pradesh,,Naugad  Gaunpalika,Hill,4,29.7961,80.66695
+Sudurpashchim Pradesh,,Shailyashikhar Municipality,Hill,4,29.70622,80.56732
+Gandaki Pradesh,,Binayi Tribeni Gaunpalika,Hill,3,27.47151,83.90572
+Gandaki Pradesh,,Binayi Tribeni Gaunpalika,Hill,3,27.65381,83.82373
+Gandaki Pradesh,,Bulingtar Gaunpalika,Hill,4,27.81471,84.19573
+Gandaki Pradesh,,Baudikali Gaunpalika,Hill,4,27.81504,84.06623
+Gandaki Pradesh,,Devchuli Municipality,Hill,4,27.71442,84.20567
+Gandaki Pradesh,,Gaidakot Municipality,Hill,3,27.73589,84.3302
+Gandaki Pradesh,,Hupsekot Gaunpalika,Hill,4,27.71887,84.04562
+Gandaki Pradesh,,Kawasoti Municipality,Hill,2,27.64981,84.12602
+Gandaki Pradesh,,Madhya Bindu Municipality,Hill,4,27.63508,83.97771
+Gandaki,NAWALPARASI_E,Chitawan National Park,Hill,4,27.57063,84.06329
+Lumbini Province,,Bhoome Gaunpalika,Hill,4,28.54705,82.71379
+Lumbini Province,,Putha Uttanganga Gaunpalika,Hill,4,28.65479,82.82322
+Lumbini Province,,Sisne Gaunpalika,Hill,4,28.70638,82.62533
+5,RUKUM_E,Dhorpatan Hunting Reserve,Hill,4,28.73138,82.95716
