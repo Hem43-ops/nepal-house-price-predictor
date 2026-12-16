@@ -1,22 +1,59 @@
 import os
 os.environ["LOKY_MAX_CPU_COUNT"] = "4"
 
+import io
 import math
+from contextlib import asynccontextmanager
 import joblib
 import pandas as pd
-from fastapi import FastAPI, HTTPException, Form, File, UploadFile
+from PIL import Image
+from fastapi import FastAPI, HTTPException, Form, File, UploadFile, Depends, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
+from sqlalchemy.orm import Session
+from slowapi import Limiter, _rate_limit_exceeded_handler
+from slowapi.util import get_remote_address
+from slowapi.errors import RateLimitExceeded
+
+from backend.database import init_db, get_db, ValuationRecord
 from backend.analyzers import analyze_property_photo, fetch_surroundings_and_hazards
 
-app = FastAPI(title="GharMulya AI • Multimodal Nepal Property Valuator", version="3.0.0")
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    init_db()
+    yield
 
+IS_PROD = os.getenv("ENV") == "production"
+app = FastAPI(
+    title="GharMulya AI • Multimodal Nepal Property Valuator",
+    version="3.0.0",
+    lifespan=lifespan,
+    docs_url=None if IS_PROD else "/docs",
+    redoc_url=None if IS_PROD else "/redoc",
+)
+
+# Rate limiting
+limiter = Limiter(key_func=get_remote_address)
+app.state.limiter = limiter
+app.add_exception_handler(RateLimitExceeded, _rate_limit_exceeded_handler)
+
+# Restricted CORS
+allowed_origins = os.getenv("ALLOWED_ORIGINS", "http://127.0.0.1:8000,http://localhost:8000").split(",")
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
-    allow_methods=["*"],
-    allow_headers=["*"],
+    allow_origins=allowed_origins,
+    allow_methods=["GET", "POST"],
+    allow_headers=["Content-Type"],
 )
+
+# Security headers middleware
+@app.middleware("http")
+async def add_security_headers(request: Request, call_next):
+    response = await call_next(request)
+    response.headers["X-Content-Type-Options"] = "nosniff"
+    response.headers["X-Frame-Options"] = "DENY"
+    response.headers["Referrer-Policy"] = "strict-origin-when-cross-origin"
+    return response
 
 MODEL_PATH = "backend/models/nepal_house_pipeline.joblib"
 GEO_PATH = "data/raw/nepal_cities_master.csv"
@@ -49,6 +86,22 @@ UNIT_TO_SQFT = {
     "kattha": 3645.0, "dhur": 182.25, "bigha": 72900.0,
 }
 
+MAX_UPLOAD_BYTES = 5 * 1024 * 1024  # 5 MB
+ALLOWED_TYPES = {"image/jpeg", "image/png", "image/webp"}
+
+async def validate_image(photo: UploadFile) -> bytes:
+    if photo.content_type not in ALLOWED_TYPES:
+        raise HTTPException(status_code=400, detail="Only JPEG, PNG, or WebP images are allowed.")
+    data = await photo.read()
+    if len(data) > MAX_UPLOAD_BYTES:
+        raise HTTPException(status_code=413, detail="Image exceeds the 5 MB size limit.")
+    try:
+        with Image.open(io.BytesIO(data)) as img:
+            img.verify()
+    except Exception:
+        raise HTTPException(status_code=400, detail="Invalid or corrupted image file.")
+    return data
+
 def haversine_km(lat1, lon1, lat2, lon2):
     R = 6371.0
     phi1, phi2 = math.radians(lat1), math.radians(lat2)
@@ -64,25 +117,42 @@ def get_locations():
     ].to_dict(orient="records")
     return {"total": len(records), "locations": records}
 
+@app.get("/api/history")
+def get_history(db: Session = Depends(get_db)):
+    rows = db.query(ValuationRecord).order_by(ValuationRecord.id.desc()).limit(10).all()
+    return [
+        {
+            "municipality": r.municipality,
+            "district": r.district,
+            "property_type": r.property_type,
+            "area_sqft": r.area_sqft,
+            "predicted_price_lakhs": r.predicted_price_lakhs,
+        }
+        for r in rows
+    ]
+
 @app.post("/api/predict")
+@limiter.limit("15/minute")
 async def predict_price(
+    request: Request,
     municipality: str = Form(...),
-    property_type: str = Form("house"),  # "house" or "land"
-    area_value: float = Form(...),
+    property_type: str = Form("house"),
+    area_value: float = Form(..., gt=0),
     area_unit: str = Form("aana"),
-    bedrooms: int = Form(4),
-    bathrooms: int = Form(3),
-    floors: float = Form(2.5),
-    parking: int = Form(1),
-    road_width_ft: int = Form(16),
-    is_pitched_road: int = Form(1),
+    bedrooms: int = Form(4, ge=1, le=20),
+    bathrooms: int = Form(3, ge=1, le=20),
+    floors: float = Form(2.5, ge=1.0, le=10.0),
+    parking: int = Form(1, ge=0, le=15),
+    road_width_ft: int = Form(16, ge=4, le=100),
+    is_pitched_road: int = Form(1, ge=0, le=1),
     facing: str = Form("East"),
-    house_age_years: int = Form(2),
-    manual_disaster_risk: str = Form("none"),  # "none", "river", "landslide", "high_voltage"
+    house_age_years: int = Form(2, ge=0, le=80),
+    manual_disaster_risk: str = Form("none"),
     custom_lat: float | None = Form(None),
     custom_lon: float | None = Form(None),
     asking_price_lakhs: float | None = Form(None),
     photo: UploadFile | None = File(None),
+    db: Session = Depends(get_db),
 ):
     match = geo_df[geo_df["municipality"].str.lower() == municipality.strip().lower()]
     if match.empty:
@@ -134,25 +204,20 @@ async def predict_price(
 
     base_pred_lakhs = float(model.predict(features_df)[0])
 
-    # Subtract base structure value if user selected "Land Only"
     if property_type == "land":
         base_pred_lakhs = max(15.0, base_pred_lakhs - 32.0)
 
-    # 1. Photo Condition Analysis (if image uploaded)
     photo_analysis = {
         "condition_label": "No photo uploaded (Default 1.00x)",
         "condition_multiplier": 1.0,
         "visual_notes": "Upload a photo of the house exterior or land plot for AI visual grading.",
     }
     if photo and photo.filename:
-        img_bytes = await photo.read()
-        if img_bytes:
-            photo_analysis = analyze_property_photo(img_bytes, property_type)
+        img_bytes = await validate_image(photo)
+        photo_analysis = analyze_property_photo(img_bytes, property_type)
 
-    # 2. Live Surroundings (Hospitals, Schools, Markets) & River/Disaster Check
     surroundings = fetch_surroundings_and_hazards(lat, lon)
 
-    # Combine automatic OSM hazards with user-reported disaster risk
     disaster_mult = surroundings["disaster_multiplier"]
     alerts = list(surroundings["hazard_alerts"])
     if manual_disaster_risk == "river":
@@ -165,7 +230,7 @@ async def predict_price(
         disaster_mult = min(disaster_mult, 0.90)
         alerts.append("User-flagged: High-tension line / ROW restriction (-10%)")
 
-    # Final Adjusted Valuation
+    # Multiply multipliers instead of subtracting
     final_lakhs = round(
         base_pred_lakhs
         * photo_analysis["condition_multiplier"]
@@ -175,6 +240,23 @@ async def predict_price(
     )
     final_crores = round(final_lakhs / 100.0, 2)
     rate_per_sqft = round((final_lakhs * 100000) / area_sqft, 0)
+
+    # Save record to database
+    record = ValuationRecord(
+        district=loc["district"],
+        municipality=loc["municipality"],
+        property_type=property_type,
+        area_sqft=area_sqft,
+        bedrooms=eff_beds,
+        floors=eff_floors,
+        house_age_years=eff_age,
+        condition_label=photo_analysis["condition_label"],
+        hazard_alerts="; ".join(alerts) if alerts else "None",
+        predicted_price_lakhs=final_lakhs,
+        asking_price_lakhs=asking_price_lakhs,
+    )
+    db.add(record)
+    db.commit()
 
     deal_type = "neutral"
     deal_status = "Enter an asking price to analyze deal value"
